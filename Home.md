@@ -5,14 +5,21 @@ This wiki is to store information about
 * Startup ("How to do research")
 * Code
 
-
+#### [People](https://github.com/Paulosophy/lab-guide/wiki/People)
 #### Research Tools
 * [Sublime & Extensions](https://github.com/Paulosophy/lab-guide/wiki/Sublime) : A very powerful and useful text editor.
+* Zotero : The best research paper tracker
+* LaTeX: A document preparation engine
+* 3D Modeling: (SolidWorks, Rhino, MeshMixer)
 
-#### How-to
-* Gain Lab Access (mailing list accesss, building access)
+#### DIY How-To Guide
+* Gain Lab Access (mailing list accesss, building access, google drive, endnote)
 * Get Reimbursed
 * Order Food for Lab Meetings
 * Print (2D, 3D, 4D)
 * Make a presentation (Slide Templates)
+* Pass HCI Prelims 
 * Find Eric
+
+#### Project Pages
+* Project descriptions and images

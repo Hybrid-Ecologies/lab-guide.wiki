@@ -8,4 +8,4 @@
 Type in `whoami` in Terminal
 
 Admin use:
-[DNS]: http://paulos2dprinter.banatao.berkeley.edu/
+[DNS](http://paulos2dprinter.banatao.berkeley.edu/)

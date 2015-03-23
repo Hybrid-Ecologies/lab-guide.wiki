@@ -6,5 +6,12 @@ This wiki is to store information about
 * Code
 
 
-### Research Tools
+#### Research Tools
 * [Sublime & Extensions](https://github.com/Paulosophy/lab-guide/wiki/Sublime) : A very powerful and useful text editor.
+#### How-to
+* Gain Lab Access (mailing list accesss, building access)
+* Get Reimbursed
+* Order Food for Lab Meetings
+* Print (2D, 3D, 4D)
+* Make a presentation (Slide Templates)
+* Find Eric

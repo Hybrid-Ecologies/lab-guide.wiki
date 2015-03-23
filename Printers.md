@@ -9,3 +9,6 @@ Type in `whoami` in Terminal
 
 Admin use:
 [DNS](http://paulos2dprinter.banatao.berkeley.edu/)
+
+### Type A Machine - Series 1 (3D Printer, 143 SDH)
+PLA Settings: [pla_settings.ini](https://github.com/Paulosophy/lab-guide/blob/master/series-1/pla_settings.ini)

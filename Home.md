@@ -18,6 +18,7 @@ This wiki is to store information about
 * Order Food for Lab Meetings
 * Print (2D, 3D, 4D)
 * Make a presentation (Slide Templates)
+* Write a paper (CHI/UIST templates)
 * Pass HCI Prelims 
 * Find Eric
 

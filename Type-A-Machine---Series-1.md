@@ -1,1 +1,0 @@
-PLA Settings: [ple_settings.ini](https://github.com/Paulosophy/lab-guide/blob/master/series-1/pla_settings.ini)

@@ -7,4 +7,4 @@ This wiki is to store information about
 
 
 ### Research Tools
-https://github.com/Paulosophy/lab-guide/wiki/Sublime
+[Sublime](https://github.com/Paulosophy/lab-guide/wiki/Sublime)

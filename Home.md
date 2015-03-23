@@ -4,3 +4,7 @@ This wiki is to store information about
 * Software (Research)
 * Startup ("How to do research")
 * Code
+
+
+### Research Tools
+https://github.com/Paulosophy/lab-guide/wiki/Sublime

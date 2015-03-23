@@ -2,6 +2,7 @@ Welcome to the lab-guide wiki! Where wonderful things are possible.
 This wiki is to store information about:
 #### People
 * [Who's who](https://github.com/Paulosophy/lab-guide/wiki/People)
+
 #### Research Tools
 * [Sublime & Extensions](https://github.com/Paulosophy/lab-guide/wiki/Sublime) : A very powerful and useful text editor.
 * Zotero : The best research paper tracker

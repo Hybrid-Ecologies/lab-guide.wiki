@@ -1,1 +1,1 @@
-PLA Settings: 
+PLA Settings: https://github.com/Paulosophy/lab-guide/blob/master/series-1/pla_settings.ini

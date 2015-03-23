@@ -11,7 +11,7 @@ This wiki is to store information about:
 * Gain Lab Access (mailing list accesss, building access, google drive, endnote)
 * Get Reimbursed
 * Order Food for Lab Meetings
-* Print (2D, 3D, 4D)
+* [Print](https://github.com/Paulosophy/lab-guide/wiki/Printers) (2D, 3D, 4D)
 * Make a presentation (Slide Templates)
 * Write a paper (CHI/UIST templates)
 * Pass HCI Prelims 

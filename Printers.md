@@ -6,3 +6,6 @@
    Protocol: IPP
 3. Email Cesar (cearto@) with your computer login to gain access:
 Type in `whoami` in Terminal
+
+Admin use:
+[DNS]: http://paulos2dprinter.banatao.berkeley.edu/

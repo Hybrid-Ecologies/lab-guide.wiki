@@ -16,7 +16,7 @@ This wiki is to store information about:
 * [Print](https://github.com/Paulosophy/lab-guide/wiki/Printers) (2D, 3D, 4D)
 * Make a presentation (Slide Templates)
 * Write a paper (CHI/UIST templates)
-* Pass HCI Prelims 
+* [Pass HCI Prelims](https://github.com/Paulosophy/lab-guide/wiki/Prelims) 
 * Find Eric
 
 #### Project Pages

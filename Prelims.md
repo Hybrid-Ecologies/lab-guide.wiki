@@ -1,4 +1,5 @@
 #### HCI (CS)
+* [Schedule](https://docs.google.com/a/berkeley.edu/document/d/1-1TnkhZMHeUGLGEgkMh29Y_9jJO3BNGvdkTqkjeOTuw/edit)
 * [Zotero Link](https://www.zotero.org/groups/berkeley_hci_prelim_reading_list)
 * [Bjoern's Prelim page](http://www.cs.berkeley.edu/~bjoern/prelims)
 * [Questions](http://www.eecs.berkeley.edu/GradAffairs/CS/Prelims/hciqu.html)

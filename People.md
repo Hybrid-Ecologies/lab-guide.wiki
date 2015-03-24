@@ -1,4 +1,4 @@
-* Cesar Torres <cearto@berkeley.edu>
-* Laura Devendorf <ldevendorf@ischool.berkeley.edu> <artfordorks.com>
+* Cesar Torres <cearto@berkeley.edu> [Homepage](www.cearto.com)
+* Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](www.artfordorks.com)
 * Rundong Tian <rutian@berkeley.edu> 
-* Tim Campbell <timcam@berkeley.edu>
+* Tim Campbell <timcam@berkeley.edu> [Homepage](www.timbcampbell.com)

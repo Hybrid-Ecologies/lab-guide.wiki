@@ -7,6 +7,9 @@
     IP: 128.32.156.200
 
     Protocol: IPP
+
+    Use: `Select Software...` or `Other...` and navigate to the driver you downloaded. IF you choose `Generic Postscript Printer`, the printer will give the "Access Denied" error.
+
 3. Email Cesar (cearto@) with your computer login to gain access:
 
     Type in `whoami` in Terminal

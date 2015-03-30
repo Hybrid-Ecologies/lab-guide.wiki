@@ -34,6 +34,5 @@ Admin use:
 2. It's **located in Fort Paulos** next to Cesar's desk, USB only.
 3. Download the [Epson Scan Driver](http://www.epson.com/cgi-bin/Store/support/supDetail.jsp?BV_UseBVCookie=yes&oid=231162&prodoid=63097270&infoType=Downloads&platform=All). General product info [here](http://www.epson.com/cgi-bin/Store/jsp/Product.do?sku=B11B210201)
 4. Plug in the USB cord before opening Epson Scan. 
-
-If you get an error message `Cannot communicate with scanner` then power cycle the scanner (power button on right side) and try again. 
+    If you get an error message `Cannot communicate with scanner` then power cycle the scanner (power button on right side) and try again. 
 5. Epson scan has a bunch of settings. I prefer `.jpg` or `.pdf` images saved to downloads folder.  

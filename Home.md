@@ -13,7 +13,7 @@ This wiki is to store information about:
 * Gain Lab Access (mailing list accesss, building access, google drive, endnote)
 * [Reimbursement Process](https://github.com/Paulosophy/lab-guide/wiki/Reimbursements) (Flights, supplies, etc...)
 * Order Food for Lab Meetings
-* [Print](https://github.com/Paulosophy/lab-guide/wiki/Printers) (2D, 3D, 4D)
+* [Print and Scan](https://github.com/Paulosophy/lab-guide/wiki/Printers) (2D, 3D, 4D)
 * Make a presentation (Slide Templates)
 * Write a paper (CHI/UIST templates)
 * [Pass HCI Prelims](https://github.com/Paulosophy/lab-guide/wiki/Prelims) 

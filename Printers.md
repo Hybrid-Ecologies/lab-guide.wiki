@@ -28,3 +28,10 @@ Admin use:
 8. Load the .gcode with the "Upload" button. Press the small print icon to the right of the file name to begin the print. 
 9. The printer will begin the warmup sequence and then purge a small amount of filament, catch this filament before the print begins. 
 10. You're a boss, you've successfully printed on the Series 1. See Cesar, Kevin, or Tim if you're not quite a boss. 
+
+### Epson Perfection V550 Photo 
+1. Stop taking pictures of paper with your phone, you're better than that. This scanner is great for all things high-quality: sketches in papers, photos, forms, etc. 
+2. It's **located in Fort Paulos** next to Cesar's desk, USB only.
+3. Download the [Epson Scan Driver](http://www.epson.com/cgi-bin/Store/support/supDetail.jsp?BV_UseBVCookie=yes&oid=231162&prodoid=63097270&infoType=Downloads&platform=All). General product info [here](http://www.epson.com/cgi-bin/Store/jsp/Product.do?sku=B11B210201)
+4. Plug in the USB cord before opening Epson Scan. If you get an error message `Cannot communicate with scanner` then power cycle the scanner (power button on right side) and try again. 
+5. Epson scan has a bunch of settings. I prefer `.jpg` or `.pdf` images saved to downloads folder.  

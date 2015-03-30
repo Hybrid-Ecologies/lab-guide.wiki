@@ -8,6 +8,7 @@ This wiki is to store information about:
 * Zotero : The best research paper tracker
 * LaTeX: A document preparation engine
 * [3D Modeling](https://github.com/Paulosophy/lab-guide/wiki/3D-Modeling): (SolidWorks, Rhino, MeshMixer)
+* Library : Personal and lab-owned books
 
 #### DIY How-To Guide
 * Gain Lab Access (mailing list accesss, building access, google drive, endnote)

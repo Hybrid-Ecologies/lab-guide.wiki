@@ -18,7 +18,7 @@ This wiki is to store information about:
 * Make a presentation (Slide Templates)
 * Write a paper (CHI/UIST templates)
 * [Pass HCI Prelims](https://github.com/Paulosophy/lab-guide/wiki/Prelims) 
-* [Find Eric | Find Eric]
+* [Find Eric |Find-Eric]
 
 #### Project Pages
 * Project descriptions and images

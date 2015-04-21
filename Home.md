@@ -19,7 +19,7 @@ This wiki is to store information about:
 * Write a paper (CHI/UIST templates)
 * [Pass HCI Prelims](https://github.com/Paulosophy/lab-guide/wiki/Prelims) 
 * [[Find Eric|Find Eric]]
-* [Supplies & Wishlist]|Supplies]]
+* [[Supplies & Wishlist|Supplies]]
 
 #### Project Pages
 * Project descriptions and images

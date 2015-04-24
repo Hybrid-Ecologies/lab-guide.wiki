@@ -18,6 +18,7 @@ Admin use:
 [DNS](http://paulos2dprinter.banatao.berkeley.edu/)
 
 #### Type A Machine - Series 1 (3D Printer, 143 SDH)
+![TypeA](http://www.3ders.org/images2014/type-a-machines-3d-printing.jpg)
 1. Add the model to `Dropbox/3DPrints-Series1` (contact Cesar for the Dropbox invite)
 2. On the Paulosoraptor computer in SDH143, load the model into the local version of Cura - it is specific to the Type A machine. (Switch Display to DVI, USER - Paulosoraptor, PSWD = email cearto@) 
 3. Use PLA Settings: [pla_settings.ini](https://github.com/Paulosophy/lab-guide/blob/master/series-1/pla_settings.ini)

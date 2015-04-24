@@ -19,14 +19,15 @@ Admin use:
 
 #### Type A Machine - Series 1 (3D Printer, 143 SDH)
 1. Add the model to `Dropbox/3DPrints-Series1` (contact Cesar for the Dropbox invite)
-2. On the Paulosoraptor computer in SDH143, load the model into the local version of Cura - it is specific to the Type A machine. 
+2. On the Paulosoraptor computer in SDH143, load the model into the local version of Cura - it is specific to the Type A machine. (Switch Display to DVI, USER - Paulosoraptor, PSWD = email cearto@) 
 3. Use PLA Settings: [pla_settings.ini](https://github.com/Paulosophy/lab-guide/blob/master/series-1/pla_settings.ini)
-4. Save your .gcode file in the same `3DPrints-Series1` Folder
-5. The Type A Series 1 printer is connected over ethernet (see Network Preference for troubleshooting. Or power cycle the printer). 
-6. Open chrome and navigate to the Series 1 bookmark
-7. Apply glue stick to the print area
-8. Load the .gcode with the "Upload" button. Press the small print icon to the right of the file name to begin the print. 
-9. The printer will begin the warmup sequence and then purge a small amount of filament, catch this filament before the print begins. 
+4. Load the PLA settings via the File -> Load settings from file option. 
+5. Save your .gcode file in the same `3DPrints-Series1` Folder
+6. The Type A Series 1 printer is connected over ethernet (see Network Preference for troubleshooting. Or power cycle the printer). 
+7. Open chrome and navigate to the Series 1 bookmark
+8. Apply glue stick to the print area
+9. Load the .gcode with the "Upload" button. Press the small print icon to the right of the file name to begin the print. 
+10. The printer will begin the warmup sequence and then purge a small amount of filament, **catch this filament before the print begins**. 
 10. You're a boss, you've successfully printed on the Series 1. See Cesar, Kevin, or Tim if you're not quite a boss. 
 
 ### Epson Perfection V550 Photo 

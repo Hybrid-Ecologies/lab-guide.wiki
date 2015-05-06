@@ -1,6 +1,8 @@
-Welcome to the lab-guide wiki! Where wonderful things are possible. 
 # Paulosophy
 ![Eric Paulos](http://www.paulos.net/images/ericRound.png)
+
+
+Welcome to the lab-guide wiki! Where wonderful things are possible. 
 This wiki is to store information about:
 #### People
 * [About us](https://github.com/Paulosophy/lab-guide/wiki/People):  A who's who of the Paulos lab. 

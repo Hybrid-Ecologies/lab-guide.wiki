@@ -1,9 +1,9 @@
-* Cesar Torres <cearto@berkeley.edu> [Homepage](www.cearto.com)
+* Cesar Torres <cearto@berkeley.edu> [Homepage](http://www.cearto.com)
 * Christie Dierk <cdierk@berkeley.edu>
-* Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](www.artfordorks.com)
+* Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](http://www.artfordorks.com)
 * Rundong Tian <rutian@berkeley.edu> 
-* Tim Campbell <timcam@berkeley.edu> [Homepage](www.timbcampbell.com)
-* Joanne Lo <jlo@berkeley.edu> [Homepage] (www.joannelo.com) 
+* Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)
+* Joanne Lo <jlo@berkeley.edu> [Homepage] (http://www.joannelo.com) 
 
 Undergrads
 * Jasper O'Leary <j.oleary@berkeley.edu>

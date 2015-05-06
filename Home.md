@@ -2,7 +2,7 @@ Welcome to the lab-guide wiki! Where wonderful things are possible.
 This wiki is to store information about:
 #### People
 * [About us](https://github.com/Paulosophy/lab-guide/wiki/People):  A who's who of the Paulos lab. 
-
+* [Undergrads](https://github.com/Paulosophy/lab-guide/wiki/Undergrad---Onboarding): Undergrads in the lab. 
 #### Research Tools
 * [Sublime & Extensions](https://github.com/Paulosophy/lab-guide/wiki/Sublime) : A very powerful and useful text editor.
 * Zotero : The best research paper tracker

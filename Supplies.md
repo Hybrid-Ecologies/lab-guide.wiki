@@ -5,6 +5,9 @@ This page is intended to capture items that we need, want, or just wish for the 
 ###Regular Supplies###
 * Speaker wire for the overhead stereo system
 * Solder tips for the nice soldering iron
+* Hole Saws
+* set of Drill bits
+
 
 ###Wishlist###
 * 

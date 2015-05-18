@@ -4,16 +4,16 @@ Two options:
 * Submit to ERSO Intranet (delay, campus purchasing).
 
 Email the following to Anthony Stamos:
-``
-Hi Anthony, 
 
-I am one of Eric Paulos's PhD students. I will be presenting at  ___ Conference (Dates) in Location. I am looking to obtain a travel token. Flying roundtrip from a Bay Area airport to Location. 
+`Hi Anthony, `
 
-Attached is the DirectBillIDRequestForm.
+`I am one of Eric Paulos's PhD students. I will be presenting at  ___ Conference (Dates) in Location. I am looking to obtain a travel token. Flying roundtrip from a Bay Area airport to Location. `
 
-Please let me know if you need any additional details. 
+`Attached is the DirectBillIDRequestForm.`
 
-Thanks!
-Your name
-``
+`Please let me know if you need any additional details. `
+
+`Thanks!`
+`Your name`
+
 With this form: http://www.erso.berkeley.edu/secure/travel/forms/DirectBillIDRequestForm.pdf

@@ -13,3 +13,7 @@ Thanks!
 Your name`
 
 With this form: http://www.erso.berkeley.edu/secure/travel/forms/DirectBillIDRequestForm.pdf
+
+Once approved, you will be given a travel token. 
+Purchase your airfare here: https://travel.ucop.edu/connexxus/
+And adhere to the Fly America Act. 

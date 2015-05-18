@@ -18,7 +18,7 @@ This wiki is to store information about:
 #### DIY How-To Guide
 * Gain Lab Access (mailing list accesss, building access, google drive, endnote)
 * [Reimbursement Process](https://github.com/Paulosophy/lab-guide/wiki/Reimbursements) (Flights, supplies, etc...)
-* [Travel] https://github.com/Paulosophy/lab-guide/wiki/Booking-travel
+* [Travel](https://github.com/Paulosophy/lab-guide/wiki/Booking-travel)
 * Order Food for Lab Meetings
 * [Print and Scan](https://github.com/Paulosophy/lab-guide/wiki/Printers) (2D, 3D, 4D)
 * Make a presentation (Slide Templates)

@@ -5,9 +5,9 @@ Two options:
 
 Email the following to Anthony Stamos:
 
-`Hi Anthony, `
+`Hi Anthony, 
 
-`I am one of Eric Paulos's PhD students. I will be presenting at  ___ Conference (Dates) in Location. I am looking to obtain a travel token. Flying roundtrip from a Bay Area airport to Location. `
+I am one of Eric Paulos's PhD students. I will be presenting at  ___ Conference (Dates) in Location. I am looking to obtain a travel token. Flying roundtrip from a Bay Area airport to Location. `
 
 `Attached is the DirectBillIDRequestForm.`
 

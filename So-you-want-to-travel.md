@@ -17,4 +17,4 @@ With this form: http://www.erso.berkeley.edu/secure/travel/forms/DirectBillIDReq
 Once approved, you will be given a travel token. 
 Purchase your airfare here: https://travel.ucop.edu/connexxus/
 
-And adhere to the Fly America Act. 
+And adhere to the Fly America Act: https://github.com/Paulosophy/lab-guide/blob/master/travel/FlyAmericaAct.pdf

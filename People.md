@@ -1,4 +1,4 @@
-* Cesar Torres <cearto@berkeley.edu> [Homepage](http://www.cearto.com)
+* ![My Unicorn](http://www.cearto.com/cesartorres.jpg) Cesar Torres <cearto@berkeley.edu> [Homepage](http://www.cearto.com)
 * Christie Dierk <cdierk@berkeley.edu>
 * Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](http://www.artfordorks.com)
 * Rundong Tian <rutian@berkeley.edu> 

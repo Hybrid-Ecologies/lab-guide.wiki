@@ -1,3 +1,7 @@
+Admin
+* Babara Goto <bgoto@berkeley.edu>
+
+PhD Students
 * Cesar Torres <cearto@berkeley.edu> [Homepage](http://www.cearto.com)
 * Christie Dierk <cdierk@berkeley.edu>
 * Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](http://www.artfordorks.com)

@@ -8,6 +8,7 @@
 * Rundong Tian <rutian@berkeley.edu> 
 * Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)
 * Joanne Lo <jlo@berkeley.edu> [Homepage] (http://www.joannelo.com) 
+* James Pierce <pierjam@gmail.com>
 
 ### Undergrads
 * Jasper O'Leary <j.oleary@berkeley.edu>

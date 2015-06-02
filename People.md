@@ -16,3 +16,4 @@
 ### Undergrads (Advised by)
 * Jasper O'Leary <j.oleary@berkeley.edu> --- (Cesar)
 * Doris Lee <dorislee@berkeley.edu>  [Homepage](http://dorisjunglinlee.com/) --- (Joanne)
+* Ethan Chiou <ethanchiou@berkeley.edu> --- (Tim)

@@ -13,5 +13,5 @@
 * Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](http://www.artfordorks.com)
 
 
-### Undergrads
-* Jasper O'Leary <j.oleary@berkeley.edu>
+### Undergrads (Advised by)
+* Jasper O'Leary <j.oleary@berkeley.edu> --- (Cesar)

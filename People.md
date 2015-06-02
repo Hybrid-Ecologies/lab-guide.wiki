@@ -4,11 +4,14 @@
 ### PhD Students
 * Cesar Torres <cearto@berkeley.edu> [Homepage](http://www.cearto.com)
 * Christie Dierk <cdierk@berkeley.edu>
-* Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](http://www.artfordorks.com)
 * Rundong Tian <rutian@berkeley.edu> 
 * Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)
 * Joanne Lo <jlo@berkeley.edu> [Homepage] (http://www.joannelo.com) 
 * James Pierce <pierjam@gmail.com>
+
+### Visiting PhD Student
+* Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](http://www.artfordorks.com)
+
 
 ### Undergrads
 * Jasper O'Leary <j.oleary@berkeley.edu>

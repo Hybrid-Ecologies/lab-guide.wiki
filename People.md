@@ -1,7 +1,7 @@
-Admin
+### Admin
 * Babara Goto <bgoto@berkeley.edu>
 
-PhD Students
+### PhD Students
 * Cesar Torres <cearto@berkeley.edu> [Homepage](http://www.cearto.com)
 * Christie Dierk <cdierk@berkeley.edu>
 * Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](http://www.artfordorks.com)
@@ -9,5 +9,5 @@ PhD Students
 * Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)
 * Joanne Lo <jlo@berkeley.edu> [Homepage] (http://www.joannelo.com) 
 
-Undergrads
+### Undergrads
 * Jasper O'Leary <j.oleary@berkeley.edu>

@@ -28,4 +28,4 @@ This wiki is to store information about:
 * [[GSR Hiring|Funding]]
 
 #### Project Pages
-* [[Project|https://github.com/Paulosophy/lab-guide/wiki/Projects]]
+* [[Projects|https://github.com/Paulosophy/lab-guide/wiki/Projects]]

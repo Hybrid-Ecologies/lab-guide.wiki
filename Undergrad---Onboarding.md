@@ -1,10 +1,10 @@
 Does not work on Firefox. Chrome and Safari work. Explorer users need to rethink their life choices. 
 [http://www.paulos.net/research/CallForResearch/](http://www.paulos.net/research/CallForResearch/)
 
-1. Add yourself to the [People page](https://github.com/Paulosophy/lab-guide/wiki/People)
-2. Add Paulosophy email list access
+1. Add yourself and your advisor/mentor to the [People page](https://github.com/Paulosophy/lab-guide/wiki/People)
+2. Add Paulosophy email list access. Send Cesar(cearto@) or Joanne(jlo@) an email with your email. You should receive a confirmation email that you are on the list. 
 3. Add building and Invention Studio access: [form](http://citris-uc.org/facilities/building-access-request-form/)
-4. List the project and advisor on [People](https://github.com/Paulosophy/lab-guide/wiki/People) page
+4. If you will be using the lab, sign up for [Invention Lab Training](http://invent.citris-uc.org/about/calendar/). 
 
 
 

@@ -5,6 +5,6 @@
 
 ### Demos
 
-![](https://github.com/echiou/metamorphe-zoetrope/blob/master/pictures/main.jpg = 200x300)
+![](https://github.com/echiou/metamorphe-zoetrope/blob/master/pictures/main.jpg)
 * MetaMorphe Zoetrope (Tim, Ethan) A strobing zoetrope for animating MetaMorphe. [Project Page](https://github.com/echiou/metamorphe-zoetrope)
  

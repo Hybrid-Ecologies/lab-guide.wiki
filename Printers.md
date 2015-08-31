@@ -14,6 +14,7 @@
 
     Type in `whoami` in Terminal
 4. Paper? It's in Fort Paulos on the bottom bookshelf!
+
 Admin use:
 [DNS](http://paulos2dprinter.banatao.berkeley.edu/)
 

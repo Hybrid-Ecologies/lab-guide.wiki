@@ -10,7 +10,7 @@
 
     Use: `Select Software...` or `Other...` and navigate to the driver you downloaded. IF you choose `Generic Postscript Printer`, the printer will give the "Access Denied" error.
 
-3. Email Cesar (cearto@) with your computer login to gain access:
+3. Email Laura (<ldevendorf@berkeley.edu>) with your computer login to gain access:
 
     Type in `whoami` in Terminal
 4. Paper? It's in Fort Paulos on the bottom bookshelf!

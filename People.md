@@ -18,3 +18,6 @@
 * Doris Lee <dorislee@berkeley.edu>  [Homepage](http://dorisjunglinlee.com/) --- (Joanne)
 * Ethan Chiou <ethanchiou@berkeley.edu> --- (Tim)
 * Emily Chou <em.chou@berkeley.edu> --- (Cesar)
+* Eric O'Neill <eoneill@berkeley.edu> --- (Kevin)
+* Tomás Vega <tomas.vega@berkeley.edu> --- (Kevin)
+* Lydia Lee <lydia.lee@berkeley.edu> --- (Joanne)

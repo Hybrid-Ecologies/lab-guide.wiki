@@ -21,3 +21,4 @@
 * Eric O'Neill <eoneill@berkeley.edu> --- (Kevin)
 * Tomás Vega <tomas.vega@berkeley.edu> --- (Kevin)
 * Lydia Lee <lydia.lee@berkeley.edu> --- (Joanne)
+* June Cong <jcong@berkeley.edu> --- (Cesar)

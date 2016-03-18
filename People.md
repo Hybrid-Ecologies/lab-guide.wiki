@@ -23,3 +23,4 @@
 * Lydia Lee <lydia.lee@berkeley.edu> --- (Joanne)
 * June Cong <jcong@berkeley.edu> --- (Cesar)
 * Connor Freeman <cfreeman@berkeley.edu> --- (Cesar)
+* Jessica Chang <jessmchang@berkeley.edu> --- (Cesar)

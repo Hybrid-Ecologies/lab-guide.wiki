@@ -19,6 +19,7 @@
 
 # Hearst Memorial Access (BiD)
 You got to complete these in order:
+
 1. Find the illusive Jennifer Taverbaugh. 298 Hearst Memorial Mining Building (offices to the right of the foyer entrance).
 2. Acquire a building access form
 3. Obtain BiD Safety Training and Orientation from an active grad BiD member ... currently only Cesar.

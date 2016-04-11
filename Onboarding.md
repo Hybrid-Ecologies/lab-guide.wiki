@@ -1,0 +1,31 @@
+# Onboarding
+1. Add yourself and your advisor/mentor to the [People page](https://github.com/Paulosophy/lab-guide/wiki/People)
+2. Add yourself to Slack (https://paulosophy.slack.com)
+2. Add Paulosophy email list access. Send Joanne(jlo@) an email with your email. You should receive a confirmation email that you are on the list. 
+3. Add building and Invention Studio access: [form](http://citris-uc.org/facilities/building-access-request-form/) (4th floor, 143, and the entrances)
+4. If you will be using the lab, sign up for [Invention Lab Training](http://invent.citris-uc.org/about/calendar/).
+5. Ping Cesar with the following information to add you to [Lab Website](http://www.hybrid-ecologies.org) - Name, Bio (Markup-able), Bio Photo (a good resolution, thx).
+
+# Graduate Onboarding
+1. Come to lab meeting (SDH 141). There will be food. Wednesdays at 12pm. 
+2. Ping Cesar to add you to the grad-students channel on Slack. 
+3. Ping Eric to add you to our shared Dropbox
+
+
+# Undergraduate Onboarding
+1. Feel free to come by lab meeting. There will be food. Wednesdays at 12pm. 
+
+# Hearst Memorial Access (BiD)
+You got to complete these in order:
+1. Find the illusive Jennifer Taverbaugh. 298 Hearst Memorial Mining Building (offices to the right of the foyer entrance).
+2. Acquire a building access form
+3. Obtain BiD Safety Training and Orientation from an active grad BiD member ... currently only Cesar.
+4. Find Bjoern and have him sign the building access form. 
+5. Turn back into Jennifer
+
+
+
+
+
+Does not work on Firefox. Chrome and Safari work. Explorer users need to rethink their life choices. 
+[http://www.paulos.net/research/CallForResearch/](http://www.paulos.net/research/CallForResearch/)

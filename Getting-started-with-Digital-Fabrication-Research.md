@@ -1,6 +1,6 @@
 ## Core Texts
 ### HCI
-* S. R. Klemmer, B. Hartmann, and L. Takayama, “How bodies matter: five themes for interaction design,” in Proceedings of the 6th conference on Designing Interactive systems, 2006, pp. 140–149.
+* S. R. Klemmer, B. Hartmann, and L. Takayama, “How bodies matter: five themes for interaction design,” in Proceedings of the 6th conference on Designing Interactive systems, 2006, pp. 140–149.[pdf](http://dl.acm.org/citation.cfm?id=1142429&CFID=786385197&CFTOKEN=74149395)
 * Mitchel Resnick. 1993. Behavior construction kits. Commun. ACM 36, 7 (July 1993), 64-71. DOI=http://dx.doi.org/10.1145/159544.159593 [PDF](http://dl.acm.org/citation.cfm?id=159593&CFID=786385197&CFTOKEN=74149395)
 
 ### Digital Fabrication

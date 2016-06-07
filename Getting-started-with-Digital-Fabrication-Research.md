@@ -10,8 +10,6 @@
 * L. Buechley, D. K. Rosner, E. Paulos, and A. Williams, “DIY for CHI: methods, communities, and values of reuse and customization,” in CHI ’09 Extended Abstracts on Human Factors in Computing Systems, New York, NY, USA, 2009, pp. 4823–4826.
 [PDF](http://dl.acm.org/citation.cfm?id=1520750&CFID=786385197&CFTOKEN=74149395)
 
-
-
 ## Software
 * Design: Adobe Creative Cloud (Illustrator and Photoshop)
 * Modeling: [TinkerCAD](https://www.tinkercad.com/)
@@ -20,10 +18,12 @@
 * CircuitBoard Milling: OtherPlan (https://othermachine.co/otherplan/)
 * Programming: Sublime (https://www.sublimetext.com/)
 
-## Skills
-* Soldering 
+## Technical Skills and Knowledge
+* Soldering ThroughHole Components (https://www.youtube.com/watch?v=Qps9woUGkvI)
+* Soldering Surface Mount Components (https://www.youtube.com/watch?v=vH9eiGzn6vk)
 * LEDs and Motors: Scherz, O'Sullivan and Igoe on LEDs and Motors [pdf](https://bcourses.berkeley.edu/courses/1376830/files/59856274/download?wrap=1)
 * O'Sullivan and Igoe, Transducers: [Sensors](https://bcourses.berkeley.edu/courses/1376830/files/59855966/download?wrap=1)
+
 ## Writing Papers 
 * Figures: Omnigraffle
 * DocumentMarkup: https://www.overleaf.com/

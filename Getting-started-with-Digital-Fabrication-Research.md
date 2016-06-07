@@ -20,6 +20,10 @@
 * CircuitBoard Milling: OtherPlan (https://othermachine.co/otherplan/)
 * Programming: Sublime (https://www.sublimetext.com/)
 
+## Skills
+* Soldering 
+* LEDs and Motors: Scherz, O'Sullivan and Igoe on LEDs and Motors [pdf](https://bcourses.berkeley.edu/courses/1376830/files/59856274/download?wrap=1)
+* O'Sullivan and Igoe, Transducers: [Sensors](https://bcourses.berkeley.edu/courses/1376830/files/59855966/download?wrap=1)
 ## Writing Papers 
 * Figures: Omnigraffle
 * DocumentMarkup: https://www.overleaf.com/

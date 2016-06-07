@@ -1,9 +1,11 @@
 ## Introduction Texts
+* P. Blikstein, “Digital Fabrication and ‘Making’ in Education: The Democratization of Invention,” FabLabs: Of Machines, Makers and Inventors, pp. 1–21, 2013.
 
 
 ## Software
 * Design: Adobe Creative Cloud (Illustrator and Photoshop)
 * Modeling: [TinkerCAD](https://www.tinkercad.com/)
+* GCode Generation: [Cura (for TAM)](https://www.typeamachines.com/downloads)
 * Electronics: [Arduino](https://www.arduino.cc/en/Main/Software) 
 * CircuitBoard Milling: OtherPlan (https://othermachine.co/otherplan/)
 * Programming: Sublime (https://www.sublimetext.com/)

@@ -12,7 +12,7 @@
 
 ## Software
 * Design: Adobe Creative Cloud (Illustrator and Photoshop)
-* Modeling: [TinkerCAD](https://www.tinkercad.com/)
+* Modeling: [TinkerCAD](https://www.tinkercad.com/) and MeshMixer [MeshMixer](http://www.meshmixer.com/)
 * GCode Generation: [Cura (for TAM)](https://www.typeamachines.com/downloads)
 * Electronics: [Arduino](https://www.arduino.cc/en/Main/Software) 
 * CircuitBoard Milling: OtherPlan (https://othermachine.co/otherplan/)

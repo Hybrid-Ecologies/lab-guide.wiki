@@ -1,5 +1,7 @@
 ## Introduction Texts
 * P. Blikstein, “Digital Fabrication and ‘Making’ in Education: The Democratization of Invention,” FabLabs: Of Machines, Makers and Inventors, pp. 1–21, 2013.
+* M. McCullough, Abstracting Craft : The Practice Digital Hand. Chapter 1. Boston, MA: The MIT Press, 1998.
+
 
 
 ## Software

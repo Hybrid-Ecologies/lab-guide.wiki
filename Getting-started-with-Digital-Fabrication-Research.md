@@ -1,4 +1,4 @@
-## Introduction Texts
+## Core Texts
 ### HCI
 * S. R. Klemmer, B. Hartmann, and L. Takayama, “How bodies matter: five themes for interaction design,” in Proceedings of the 6th conference on Designing Interactive systems, 2006, pp. 140–149.
 

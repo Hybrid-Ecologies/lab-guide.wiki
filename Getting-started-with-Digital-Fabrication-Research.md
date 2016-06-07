@@ -24,7 +24,7 @@
 * LEDs and Motors: Scherz, O'Sullivan and Igoe on LEDs and Motors [pdf](https://bcourses.berkeley.edu/courses/1376830/files/59856274/download?wrap=1)
 * O'Sullivan and Igoe, Transducers: [Sensors](https://bcourses.berkeley.edu/courses/1376830/files/59855966/download?wrap=1)
 
-## Coding Libaries
+## Coding Libraries
 * [Paper.js](http://paperjs.org/)
 
 ## Writing Papers 

@@ -26,3 +26,4 @@
 * Jessica Chang <jessmchang@berkeley.edu> --- (Cesar)
 * Ryan Kapur <ryankapur@berkeley.edu> --- (Cesar)
 * Niraj Rao <niraj.a.rao@berkeley.edu> --- (Cesar)
+* Jacqueline Garcia <jackieg.017@berkeley.edu> --- (Cesar)

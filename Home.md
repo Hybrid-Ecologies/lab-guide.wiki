@@ -19,6 +19,7 @@ This wiki is to store information about:
 * Library : Personal and lab-owned books
 
 #### DIY How-To Guide
+* Getting Started with Digital Fabrication Research
 * Gain Lab Access (mailing list accesss, building access, google drive, endnote)
 * [Reimbursement Process](https://github.com/Paulosophy/lab-guide/wiki/Reimbursements) (Flights, supplies, etc...)
 * [Travel](https://github.com/Paulosophy/lab-guide/wiki/Booking-travel)

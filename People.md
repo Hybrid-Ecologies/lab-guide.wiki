@@ -8,6 +8,7 @@
 * Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)
 * Joanne Lo <jlo@berkeley.edu> [Homepage] (http://www.joannelo.com) 
 * James Pierce <pierjam@gmail.com>
+* Sarah Sterman <ssterman@berkeley.edu>
 
 ### Visiting PhD Student
 * Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](http://www.artfordorks.com)

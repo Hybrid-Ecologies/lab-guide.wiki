@@ -24,9 +24,9 @@ You got to complete these in order:
 1. Find the illusive Jennifer Taverbaugh. 298 Hearst Memorial Mining Building (offices to the right of the foyer entrance).
 2. Acquire a building access form.
 3. Obtain BiD Safety Training and Orientation from an active grad BiD member ... currently only Cesar.
-4. Check out BiD internal... http://bid.berkeley.edu/internal/index.php/Main_Page
-4. Find Bjoern and have him sign the building access form. 
-5. Turn back into Jennifer.
+4. Check out BiD internal... http://bid.berkeley.edu/internal/index.php/Moving_into_BID_HOWTO
+5. Find Bjoern (Jacobs 2nd Floor) and have him sign the building access form. 
+6. Turn back into Jennifer.
 
 
 

@@ -5,6 +5,7 @@
 4. Add building and Invention Studio access: [form](http://citris-uc.org/facilities/building-access-request-form/) (4th floor, 143, and the entrances)
 5. If you will be using the lab, sign up for [Invention Lab Training](http://invent.citris-uc.org/about/calendar/).
 6. Ping Cesar with the following information to add you to [Lab Website](http://www.hybrid-ecologies.org) - Name, Bio (Markup-able), Bio Photo (a good resolution, thx).
+7. Install printer driver: https://github.com/Paulosophy/lab-guide/wiki/Printers
 
 # Graduate Onboarding
 1. Complete general onboarding.

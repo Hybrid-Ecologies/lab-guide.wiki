@@ -9,10 +9,10 @@
 
 # Graduate Onboarding
 1. Complete general onboarding.
-2. Come to lab meeting (SDH 141). There will be food. Wednesdays at 12pm. 
+2. Come to lab meeting (SDH 141). There will be food. Ask for current day/time. (summer '16: Thursday 12pm) 
 3. Ping Cesar to add you to the grad-students channel on Slack. 
 4. Ping Eric to add you to our shared Dropbox
-
+5. Complete human subjects research training, if applicable: http://cphs.berkeley.edu/training.html
 
 # Undergraduate Onboarding
 1. Complete general onboarding.
@@ -21,7 +21,7 @@
 # Hearst Memorial Access (BiD)
 You got to complete these in order:
 
-1. Find the illusive Jennifer Taverbaugh. 298 Hearst Memorial Mining Building (offices to the right of the foyer entrance).
+1. Find the elusive Jennifer Taverbaugh. 298 Hearst Memorial Mining Building (offices to the right of the foyer entrance).
 2. Acquire a building access form.
 3. Obtain BiD Safety Training and Orientation from an active grad BiD member ... currently only Cesar.
 4. Check out BiD internal... http://bid.berkeley.edu/internal/index.php/Moving_into_BID_HOWTO

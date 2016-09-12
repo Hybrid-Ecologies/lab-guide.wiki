@@ -8,7 +8,7 @@
 
     Protocol: IPP
 
-    Use: `Select Software...` or `Other...` and navigate to the driver you downloaded. IF you choose `Generic Postscript Printer`, the printer will give the "Access Denied" error.
+    Use: `Select Software...` or `Other...` and navigate to the driver you downloaded (HL-3170CDW series CUPS). IF you choose `Generic Postscript Printer`, the printer will give the "Access Denied" error.
 
 3. Email Cesar (<cearto@berkeley.edu>) with your computer login to gain access:
 

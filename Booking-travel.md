@@ -23,4 +23,6 @@ And adhere to the Fly America Act: https://github.com/Paulosophy/lab-guide/blob/
 ***
 Also, when you submit your request, please provide, along with your DBID request form, the business purpose for your travel which should include the name of the project on which you are working and an explanation for how the travel benefits this project. 
 
-For your airfare cost estimate please find and place your flight on 24 hour hold using connexxus at the following URL:  https://travel.ucop.edu/connexxus/  Please copy myself and Miriam on the flight hold email. 
+You will need Miriam to book your flight. I use Google Flights to find an itinerary that works for me and send here the details. 
+DON'T LET THEM CONNECT YOU THROUGH TO CONNEXUS. 
+As grad students (non-employees) we don't have access to connexus. 

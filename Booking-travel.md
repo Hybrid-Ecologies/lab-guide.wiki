@@ -12,8 +12,9 @@ Email the following to Miriam Kader (mkader@berkeley.edu):
 > Please let me know if you need any additional details.
 > Thanks!
 > Your name
-With this form: http://www.erso.berkeley.edu/erso/sites/default/files/uploads/DirectBillIDRequestForm.pdf
 
+
+With this form: http://www.erso.berkeley.edu/erso/sites/default/files/uploads/DirectBillIDRequestForm.pdf
 Once approved, you will be given a travel token. 
 You will need Miriam to book your flight. I use Google Flights to find an itinerary that works for me and send here the details. 
 DON'T LET THEM CONNECT YOU THROUGH TO CONNEXUS. 

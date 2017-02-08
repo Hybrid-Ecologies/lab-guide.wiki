@@ -17,6 +17,14 @@
 
 Admin use:
 [DNS](http://paulos2dprinter.banatao.berkeley.edu/)
+#### Flexible Silver-Ink Circuit Printer - Epson ET-2550 (2D Printer, 143 SDH)
+This printer exclusively uses AgIC Ink. 
+Use Photo paper settings, K=100%, Quality: Best. 
+
+1. Download and install the [driver](https://epson.com/Support/Printers/All-In-Ones/ET-Series/Epson-ET-2550/s/SPT_C11CE91201)
+2. Load paper. Only use Circuit paper, PET film
+
+(Sample Circuits)[https://agic.cc/sample_sheet_en.pdf]
 
 #### Type A Machine - Series 1 (3D Printer, 143 SDH)
 ![TypeA](http://www.3ders.org/images2014/type-a-machines-3d-printing.jpg)

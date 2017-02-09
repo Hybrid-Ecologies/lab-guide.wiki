@@ -19,11 +19,11 @@ Admin use:
 [DNS](http://paulos2dprinter.banatao.berkeley.edu/)
 #### Flexible Silver-Ink Circuit Printer - Epson ET-2550 (2D Printer, 143 SDH)
 This printer exclusively uses AgIC Ink. 
-Use Photo paper settings, K=100%, Quality: Best. 
+Use Photo paper settings, K=100%, Quality: Quality. 
 
 1. Download and install the [driver](https://epson.com/Support/Printers/All-In-Ones/ET-Series/Epson-ET-2550/s/SPT_C11CE91201)
 2. Load paper. Only use Circuit paper, PET film
-
+3. For easy printing, add two new custom sizes (below) and save a Preset with Quality and Photo Glossy Paper options. 
 (Sample Circuits)[https://agic.cc/sample_sheet_en.pdf]
 ![CircuitPaper](https://github.com/Paulosophy/lab-guide/blob/master/CircuitPaper.png)
 ![CircuitPaper](https://github.com/Paulosophy/lab-guide/blob/master/CircuitPET.png)

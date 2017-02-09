@@ -25,6 +25,9 @@ Use Photo paper settings, K=100%, Quality: Best.
 2. Load paper. Only use Circuit paper, PET film
 
 (Sample Circuits)[https://agic.cc/sample_sheet_en.pdf]
+![CircuitPaper](https://github.com/Paulosophy/lab-guide/blob/master/CircuitPaper.png)
+![CircuitPaper](https://github.com/Paulosophy/lab-guide/blob/master/CircuitPET.png)
+![CircuitPaper](https://github.com/Paulosophy/lab-guide/blob/master/SavePreset.png)
 
 #### Type A Machine - Series 1 (3D Printer, 143 SDH)
 ![TypeA](http://www.3ders.org/images2014/type-a-machines-3d-printing.jpg)

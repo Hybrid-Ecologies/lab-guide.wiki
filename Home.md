@@ -21,6 +21,7 @@ This wiki is to store information about:
 #### DIY How-To Guide
 * Getting Started with Digital Fabrication Research
 * Gain Lab Access (mailing list accesss, building access, google drive, endnote)
+* [Conference info](https://github.com/Paulosophy/lab-guide/wiki/Conference-info) (Reviewing, etc..)
 * [Reimbursement Process](https://github.com/Paulosophy/lab-guide/wiki/Reimbursements) (Flights, supplies, etc...)
 * [Travel](https://github.com/Paulosophy/lab-guide/wiki/Booking-travel)
 * Order Food for Lab Meetings

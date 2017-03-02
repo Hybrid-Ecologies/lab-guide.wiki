@@ -1,0 +1,2 @@
+# Required training
+To run studies with human subjects, you must complete the CITI training. Specifically, [Required Human Subjects Research Training for UC Berkeley Faculty, Staff, and Students](http://cphs.berkeley.edu/training.html). That link has good information about the steps you'll need to take to complete everything.

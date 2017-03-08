@@ -1,3 +1,8 @@
+# Getting travel funding
+http://grad.berkeley.edu/financial/fellowships/
+
+# Reserving travel
+
 Two options: 
 
 * Paying personally and submitting for reimbursement (immediate) OR

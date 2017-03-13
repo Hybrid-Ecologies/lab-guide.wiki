@@ -8,7 +8,7 @@ Two options:
 * Paying personally and submitting for reimbursement (immediate) OR
 * Submit to ERSO Intranet (delay, campus purchasing).
 
-Email the following to Miriam Kader (mkader@berkeley.edu):
+To submit to ERSO Intranet, email the following to Miriam Kader (mkader@berkeley.edu):
 
 > Hi Miriam,
 > I am one of Eric Paulos's PhD students. I will be presenting at  ___ Conference (Dates) in Location. I am looking to obtain a travel token. Flying roundtrip from a Bay Area airport to Location.

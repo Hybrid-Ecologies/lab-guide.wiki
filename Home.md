@@ -32,7 +32,7 @@ This wiki is to store information about:
 * [Pass HCI Prelims](https://github.com/Paulosophy/lab-guide/wiki/Prelims) 
 * [[Supplies & Wishlist|Supplies]]
 * [[GSR Hiring|Funding]]
-* [Label-maker instructions]
+* [Label-maker instructions](https://github.com/Paulosophy/lab-guide/wiki/Dymo-LabelManager-PNP)
 
 #### Project Pages
 * [[Projects|https://github.com/Paulosophy/lab-guide/wiki/Projects]]

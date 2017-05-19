@@ -9,7 +9,7 @@
 * Joanne Lo <jlo@berkeley.edu> [Homepage] (http://www.joannelo.com) 
 * James Pierce <pierjam@gmail.com>
 * Sarah Sterman <ssterman@berkeley.edu>
-* Molly Nicholas <molecule@berkeley.edu> [Homepage](http://mollynicholas.wordpress.com)
+* Molly Nicholas <molecule@berkeley.edu> [Homepage](https://molecule.github.io/)
 
 ### Visiting PhD Student
 * Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](http://www.artfordorks.com)

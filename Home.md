@@ -15,6 +15,9 @@ This wiki is to store information about:
 * [Sublime & Extensions](https://github.com/Paulosophy/lab-guide/wiki/Sublime) : A very powerful and useful text editor.
 * Zotero : The best research paper tracker
 * LaTeX: A document preparation engine
+* Overleaf: A web-based group-editable LaTeX system.
+    - [Empty CHI template](https://www.overleaf.com/9573250nngjfqswrbrr#/34756603/)
+    - [Toolyard: A collection of useful LaTeX commands.](https://www.overleaf.com/9571211zrxzkkcjzdrq#/34746873/)
 * [3D Modeling](https://github.com/Paulosophy/lab-guide/wiki/3D-Modeling): (SolidWorks, Rhino, MeshMixer)
 * Library : Personal and lab-owned books
 

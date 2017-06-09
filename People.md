@@ -16,7 +16,7 @@
 
 
 ### Undergrads (Advised by)
-* Arianna Ninh <ariannaninh@berkeley.edu> -- (Molly)
+* Arianna Ninh <ariannaninh@berkeley.edu> --- (Molly)
 * Jasper O'Leary <j.oleary@berkeley.edu> --- (Cesar)
 * Doris Lee <dorislee@berkeley.edu>  [Homepage](http://dorisjunglinlee.com/) --- (Joanne)
 * Ethan Chiou <ethanchiou@berkeley.edu> --- (Tim)

@@ -1,9 +1,9 @@
 # Onboarding
-1. Add yourself and your advisor/mentor to the [People page](https://github.com/Paulosophy/lab-guide/wiki/People)
-2. Add yourself to Slack (https://paulosophy.slack.com)
+1. Add yourself and your advisor/mentor (should be Eric Paulos in almost all cases) to the [People page](https://github.com/Paulosophy/lab-guide/wiki/People)
+2. Add yourself to Slack (https://hybridecologies.slack.com)
 3. Add Paulosophy email list access (paulosophy@list.berkeley.edu). Send Joanne(jlo@) an email with your email. You should receive a confirmation email that you are on the list. 
-4. Add building and Invention Studio access: [form](http://citris-uc.org/facilities/building-access-request-form/) (4th floor, 143, and the entrances)
-5. If you will be using the lab, sign up for [Invention Lab Training](http://invent.citris-uc.org/about/calendar/).
+4. Add building and Invention Studio access: [form](http://citris-uc.org/facilities/building-access-request-form/) (4th floor, 143, and the entrances, NOT 141) (Eric Paulos should be PI/Supervisor here too).
+5. If you will be using the lab, sign up for [Invention Lab Training with Chris](http://invent.citris-uc.org/about/calendar/).
 6. Ping Cesar with the following information to add you to [Lab Website](http://www.hybrid-ecologies.org) - Name, Bio (Markup-able), Bio Photo (a good resolution, thx).
 7. Install printer driver: https://github.com/Paulosophy/lab-guide/wiki/Printers
 

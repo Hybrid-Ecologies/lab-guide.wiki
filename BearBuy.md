@@ -1,3 +1,5 @@
+bearbuy.is.berkeley.edu
+
 # Ordering from the catalog
 TBA later (you can kind of figure it out yourself)
 

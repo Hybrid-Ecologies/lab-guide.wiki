@@ -25,6 +25,7 @@ This wiki is to store information about:
 * Getting Started with Digital Fabrication Research
 * [Human Subjects Training](https://github.com/Paulosophy/lab-guide/wiki/Required-Human-Subjects-Research-Training)
 * Gain Lab Access (mailing list accesss, building access, google drive, endnote)
+* [Submit an order through BearBuy](https://github.com/Paulosophy/lab-guide/wiki/BearBuy)
 * [Conference info](https://github.com/Paulosophy/lab-guide/wiki/Conference-info) (Reviewing, etc..)
 * [Reimbursement Process](https://github.com/Paulosophy/lab-guide/wiki/Reimbursements) (Flights, supplies, etc...)
 * [Travel](https://github.com/Paulosophy/lab-guide/wiki/Booking-travel)

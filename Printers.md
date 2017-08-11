@@ -24,7 +24,7 @@ Use Photo paper settings, K=100%, Quality: Quality.
 1. Download and install the [driver](https://epson.com/Support/Printers/All-In-Ones/ET-Series/Epson-ET-2550/s/SPT_C11CE91201)
 2. Load paper. Only use Circuit paper, PET film
 3. For easy printing, add two new custom sizes (below) and save a Preset with Quality and Photo Glossy Paper options. 
-(Sample Circuits)[https://agic.cc/sample_sheet_en.pdf]
+[Sample Circuits](https://assets.agic.cc/pages/files/sample_sheet_en.pdf)
 ![CircuitPaper](https://github.com/Paulosophy/lab-guide/blob/master/CircuitPaper.png)
 ![CircuitPaper](https://github.com/Paulosophy/lab-guide/blob/master/CircuitPET.png)
 ![CircuitPaper](https://github.com/Paulosophy/lab-guide/blob/master/SavePreset.png)

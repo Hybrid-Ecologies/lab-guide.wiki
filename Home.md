@@ -30,7 +30,7 @@ This wiki is to store information about:
 * [Conference info](https://github.com/Paulosophy/lab-guide/wiki/Conference-info) (Reviewing, etc..)
 * [Reimbursement Process](https://github.com/Paulosophy/lab-guide/wiki/Reimbursements) (Flights, supplies, etc...)
 * [Travel](https://github.com/Paulosophy/lab-guide/wiki/Booking-travel)
-* Order Food for Lab Meetings
+* [Order Food for Lab Meetings](https://github.com/Paulosophy/lab-guide/wiki/Ordering-food-for-lab-meetings.)
 * [Print and Scan](https://github.com/Paulosophy/lab-guide/wiki/Printers) (2D, 3D, 4D)
 * Make a presentation (Slide Templates)
 * [Pass HCI Prelims](https://github.com/Paulosophy/lab-guide/wiki/Prelims) 

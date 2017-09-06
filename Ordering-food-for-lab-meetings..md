@@ -9,7 +9,7 @@
 # Details
 1. Prepare order.
     - Log into Caviar (owned by Square). Email account is paulosophy464@gmail.com. Contact Molly (molecule@) for the password information. Order confirmation will be sent to paulosophy464@ so if you need to check, that's where to check.
-    - Be sure to give at least 48 hours advance notice.
+    - Be sure to give at least 24 hours advance notice.
     - Email A-Niesha Sapp to let her know our order will be delivered to the 3rd floor Tech Museum office.
     - A-Niesha's contact info: Work cell is 510-981-9371. Personal 510-697-7277.
  
@@ -18,6 +18,7 @@
     - There are printed out ENT forms in the lab. Fill out the highlighted portions as appropriate.
     - Get Eric to sign it and indicate the fund.
     - [ENT forms also available on our Box account.](https://berkeley.box.com/s/vq0i2hv87wxf5w9ru6fjrzotuj407s9f)
+    - [ENT (Entertainment Reimbursement Form) forms also available from the ERSO intranet.](http://www.erso.berkeley.edu/erso/content/entertainment-resources#Forms)
 
 3. Get invoice from Ravnit.
     - Caviar/Square will automatically send the invoice to Ravnit, who will forward it to you.

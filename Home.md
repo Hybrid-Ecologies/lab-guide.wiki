@@ -25,6 +25,7 @@ This wiki is to store information about:
 * Getting Started with Digital Fabrication Research
 * [Human Subjects Training](https://github.com/Paulosophy/lab-guide/wiki/Required-Human-Subjects-Research-Training)
 * [IRB](https://github.com/Paulosophy/lab-guide/wiki/IRB)
+* [How to Take Good Pictures](https://github.com/Paulosophy/lab-guide/wiki/How-to-take-good-pictures)
 * [Gain Lab Access (mailing list accesss, building access, google drive, endnote)](https://github.com/Paulosophy/lab-guide/wiki/Lab-access)
 * [Submit an order through BearBuy](https://github.com/Paulosophy/lab-guide/wiki/BearBuy)
 * [Conference info](https://github.com/Paulosophy/lab-guide/wiki/Conference-info) (Reviewing, etc..)

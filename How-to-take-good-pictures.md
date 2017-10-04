@@ -54,6 +54,7 @@ Make the aperture big. Adjust shutter speed to be much faster so you get the sam
 * Focus
 * Take a picture.
 * Post-process. 
+* why use dedicated grey card vs. piece of paper? Paper may not be spectrally neutral, and potentially too overexposed to recover white balance info
 
 ![wb_card](https://github.com/Paulosophy/lab-guide/blob/master/whitebal.jpg)
 

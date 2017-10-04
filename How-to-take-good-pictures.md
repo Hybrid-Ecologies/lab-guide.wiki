@@ -2,9 +2,9 @@
 
 ## General camera / settings information
 ### Lenses
-    * Wide lenses (lower XX mm number) have more distortion. If you have super wide FOV, and you get too close, you'll distort your images.
-    * 50mm is a pretty good medium-range. Most of the sensors are "cropped", so the sides get lost (a 50mm is actually closer to a 70mm lenses). 
-    * Numbers are usually on the lens.  Lab camera is a 18-55 zoom lens. If it looks too fish-eyey you zoom in to close your FOV.
+* Wide lenses (lower XX mm number) have more distortion. If you have super wide FOV, and you get too close, you'll distort your images.
+* 50mm is a pretty good medium-range. Most of the sensors are "cropped", so the sides get lost (a 50mm is actually closer to a 70mm lenses). 
+* Numbers are usually on the lens.  Lab camera is a 18-55 zoom lens. If it looks too fish-eyey you zoom in to close your FOV.
 
 ### Settings
 1. Taking pictures in RAW can make it easier to fix things in post-production (except motion blur, extremely over/under exposed pictures). Can also help w/ keeping consistent white balance.

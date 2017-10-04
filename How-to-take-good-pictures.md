@@ -2,9 +2,9 @@
 
 ## General camera / settings information
 ### Lenses
-    - Wide lenses (lower XX mm number) have more distortion. If you have super wide FOV, and you get too close, you'll distort your images.
-    - 50mm is a pretty good medium-range. Most of the sensors are "cropped", so the sides get lost (a 50mm is actually closer to a 70mm lenses). 
-    - Numbers are usually on the lens.  Lab camera is a 18-55 zoom lens. If it looks too fish-eyey you zoom in to close your FOV.
+    * Wide lenses (lower XX mm number) have more distortion. If you have super wide FOV, and you get too close, you'll distort your images.
+    * 50mm is a pretty good medium-range. Most of the sensors are "cropped", so the sides get lost (a 50mm is actually closer to a 70mm lenses). 
+    * Numbers are usually on the lens.  Lab camera is a 18-55 zoom lens. If it looks too fish-eyey you zoom in to close your FOV.
 
 ### Settings
 1. Taking pictures in RAW can make it easier to fix things in post-production (except motion blur, extremely over/under exposed pictures). Can also help w/ keeping consistent white balance.
@@ -42,17 +42,17 @@ Use a small aperture: deeper depth of focus, entire picture is in focus, image s
 Make the aperture big. Adjust shutter speed to be much faster so you get the same amount of light.
 
 #### Easy White Balance
-    - Place the little card in your shot. This defines a reference "white/neutral" so you can fix your images later in post-processing.
+    * Place the little card in your shot. This defines a reference "white/neutral" so you can fix your images later in post-processing.
     - Focus
     - Take a picture.
     - Post-process. 
 
 #### Post-processing
 Post-processing
-    - LightRoom is free for us. Photomanager + just the right amount of Photoshop.
-    - use white balance eyedropper in lightroom on white balance card for a good starting point for adjusting white balance
-    - Changing the exposure up makes things brighter, down makes things darker.
-    - edits (e.g. white balance, exposure) can be synchronized between photos 
+    * LightRoom is free for us. Photomanager + just the right amount of Photoshop.
+    * use white balance eyedropper in lightroom on white balance card for a good starting point for adjusting white balance
+    * Changing the exposure up makes things brighter, down makes things darker.
+    * edits (e.g. white balance, exposure) can be synchronized between photos 
 
 ### Troubleshooting
 1. Too dark/too bright
@@ -64,7 +64,7 @@ Post-processing
     - if you get weird splotchy colors in your pictures, like one side is much redder, you probably need to turn off other light-sources.
 
 3. Blurry image
-    - How long is the shutter speed? Good rule of thumb is that you can shoot 1/(lens mm ) seconds hand held.
+    - How long is the shutter speed? Good rule of thumb is that you can shoot 1/(lens mm) seconds hand held.
     - e.g. with a 50mm lens, I can shoot with a shutter speed of 1/50 seconds without motion blur, even without a tripod
     - increase shutter speed, use a tripod, use a remote or timer (for really slow shutter speeds)  
 

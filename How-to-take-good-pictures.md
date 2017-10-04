@@ -68,7 +68,7 @@ Post-processing
 1. Too dark/too bright
     - When taking the picture, look for the exposure meter 
     - modify settings to center the exposure meter
-    - ex: On screen when viewing picture: bar in lower-right is pointing to the left. When the picture was taken, it was all black.
+    - e.g. On screen when viewing picture: bar in lower-right is pointing to the left. When the picture was taken, it was all black.
 
 2. Splotchy colors
     - if you get weird splotchy colors in your pictures, like one side is much redder, you probably need to turn off other light-sources, or try to even out the lighting your are using. 

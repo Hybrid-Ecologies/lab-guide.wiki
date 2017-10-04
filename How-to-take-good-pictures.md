@@ -67,7 +67,8 @@ Post-processing
     - ex: On screen when viewing picture: bar in lower-right is pointing to the left. When the picture was taken, it was all black.
 
 2. Splotchy colors
-    - if you get weird splotchy colors in your pictures, like one side is much redder, you probably need to turn off other light-sources.
+    - if you get weird splotchy colors in your pictures, like one side is much redder, you probably need to turn off other light-sources, or try to even out the lighting your are using. 
+    - e.g. all the pictures above are brighter on the left side than the right (lights on the right were off during the demo)
 
 3. Blurry image
     - How long is the shutter speed? Good rule of thumb is that you can shoot 1/(lens mm) seconds hand held.

@@ -42,10 +42,10 @@ Use a small aperture: deeper depth of focus, entire picture is in focus, image s
 Make the aperture big. Adjust shutter speed to be much faster so you get the same amount of light.
 
 #### Easy White Balance
-    * Place the little card in your shot. This defines a reference "white/neutral" so you can fix your images later in post-processing.
-    - Focus
-    - Take a picture.
-    - Post-process. 
+*  Place the little card in your shot. This defines a reference "white/neutral" so you can fix your images later in post-processing.
+* Focus
+* Take a picture.
+* Post-process. 
 
 #### Post-processing
 Post-processing

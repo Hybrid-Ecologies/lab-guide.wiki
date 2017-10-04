@@ -40,14 +40,14 @@ Use a small aperture: deeper depth of focus, entire picture is in focus, image s
 
 ![deep_dof](https://github.com/Paulosophy/lab-guide/blob/master/deep_dof.jpg)
 
-50mm lens, f16, 1/6 second, ISO 100
+    50mm lens, f16, 1/6 second, ISO 100
 
 #### To get shallow depth of focus
 Make the aperture big. Adjust shutter speed to be much faster so you get the same amount of light.
 
 ![shallow_dof](https://github.com/Paulosophy/lab-guide/blob/master/shallow_dof.jpg)
 
-50mm lens, f1.4, 1/1000 second, ISO 100
+    50mm lens, f1.4, 1/1000 second, ISO 100
 
 #### Easy White Balance
 *  Place the little card in your shot. This defines a reference "white/neutral" so you can fix your images later in post-processing.

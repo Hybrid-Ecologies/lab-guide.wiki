@@ -77,7 +77,7 @@ Post-processing
 3. Blurry image
     - How long is the shutter speed? Good rule of thumb is that you can shoot 1/(lens mm) seconds hand held.
     - e.g. with a 50mm lens, I can shoot with a shutter speed of 1/50 seconds without motion blur, even without a tripod
-    - increase shutter speed, use a tripod, use a remote or timer (for really slow shutter speeds)  
+    - Still blurry? increase shutter speed, use a tripod, or use a remote or timer (for really slow shutter speeds)  
 
 
 

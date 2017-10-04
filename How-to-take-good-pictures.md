@@ -49,10 +49,10 @@ Make the aperture big. Adjust shutter speed to be much faster so you get the sam
 
 #### Post-processing
 Post-processing
-    * LightRoom is free for us. Photomanager + just the right amount of Photoshop.
-    * use white balance eyedropper in lightroom on white balance card for a good starting point for adjusting white balance
-    * Changing the exposure up makes things brighter, down makes things darker.
-    * edits (e.g. white balance, exposure) can be synchronized between photos 
+* LightRoom is free for us. Photomanager + just the right amount of Photoshop.
+* use white balance eyedropper in lightroom on white balance card for a good starting point for adjusting white balance
+* Changing the exposure up makes things brighter, down makes things darker.
+* edits (e.g. white balance, exposure) can be synchronized between photos 
 
 ### Troubleshooting
 1. Too dark/too bright

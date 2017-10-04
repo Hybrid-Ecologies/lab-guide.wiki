@@ -38,14 +38,20 @@ This is especially important if you plan on putting pictures side by side for a 
 #### To get a sharp crisp picture
 Use a small aperture: deeper depth of focus, entire picture is in focus, image should be very crisp.
 
+![deep_dof](https://github.com/Paulosophy/lab-guide/blob/master/deep_dof.jpg)
+
 #### To get shallow depth of focus
 Make the aperture big. Adjust shutter speed to be much faster so you get the same amount of light.
+
+![shallow_dof](https://github.com/Paulosophy/lab-guide/blob/master/shallow_dof.jpg)
 
 #### Easy White Balance
 *  Place the little card in your shot. This defines a reference "white/neutral" so you can fix your images later in post-processing.
 * Focus
 * Take a picture.
 * Post-process. 
+
+![wb_card](https://github.com/Paulosophy/lab-guide/blob/master/whitebal.jpg)
 
 #### Post-processing
 Post-processing

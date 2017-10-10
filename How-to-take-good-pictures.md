@@ -80,7 +80,9 @@ Post-processing
     - e.g. with a 50mm lens, I can shoot with a shutter speed of 1/50 seconds without motion blur, even without a tripod
     - Still blurry? increase shutter speed, use a tripod, or use a remote or timer (for really slow shutter speeds)  
 
+### References (from IDD)
 
+to get an idea of how much detail goes into a professional product shot: https://www.youtube.com/watch?v=rqC2xpCaG80#t=88
 
 
 

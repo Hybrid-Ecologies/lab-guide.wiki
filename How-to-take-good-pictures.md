@@ -1,5 +1,10 @@
 # How to take good pictures.
 
+## Specifics about OUR cameras
+#### Wasabi
+- This camera should never leave 143.
+- If you get "movie recording stopped automatically" that probably means [the SD card can't write fast enough.](http://photography-on-the.net/forum/showthread.php?t=996021) You need a class 10 card with enough space, or [lower the quality of video you're recording.](https://www.youtube.com/watch?v=1WFK22NDypE)
+
 ## General camera / settings information
 ### Lenses
 * Wide lenses (lower _XX_mm number) have more distortion. If you have super wide FOV, and you get too close, you'll distort your images.

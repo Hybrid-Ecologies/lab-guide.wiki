@@ -23,8 +23,6 @@ Are you a new student that needs to onboard? Check out [our handy on-boarding gu
 * Library : Personal and lab-owned books
 
 #### DIY How-To Guide
-* Getting Started with Digital Fabrication Research
-* [Human Subjects Training](https://github.com/Paulosophy/lab-guide/wiki/Required-Human-Subjects-Research-Training)
 * [IRB](https://github.com/Paulosophy/lab-guide/wiki/IRB)
 * [How to Take Good Pictures](https://github.com/Paulosophy/lab-guide/wiki/How-to-take-good-pictures)
 * [Submit an order through BearBuy](https://github.com/Paulosophy/lab-guide/wiki/BearBuy)
@@ -33,7 +31,6 @@ Are you a new student that needs to onboard? Check out [our handy on-boarding gu
 * [Travel](https://github.com/Paulosophy/lab-guide/wiki/Booking-travel)
 * [Order Food for Lab Meetings](https://github.com/Paulosophy/lab-guide/wiki/Ordering-food-for-lab-meetings.)
 * [Print and Scan](https://github.com/Paulosophy/lab-guide/wiki/Printers) (2D, 3D, 4D)
-* Make a presentation (Slide Templates)
 * [Pass HCI Prelims](https://github.com/Paulosophy/lab-guide/wiki/Prelims) 
 * [[Supplies & Wishlist|Supplies]]
 * [[GSR Hiring|Funding]]

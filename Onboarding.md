@@ -1,4 +1,16 @@
 # Onboarding
+
+## Undergraduate Onboarding
+1. Complete general onboarding.
+
+## Graduate Onboarding
+1. Complete general onboarding.
+3. Ping Cesar to add you to the grad-students channel on Slack. 
+4. Ping Eric to add you to our shared Box account.
+5. Ping Molly (molecule@) to get the lab email account password (paulosophy464@gmail.com)
+6. Get access to [Hearst Memorial building](https://github.com/Paulosophy/lab-guide/wiki/Onboarding#hearst-memorial-access-bid)
+
+## General onboarding
 1. Add yourself and your advisor/mentor to the [People page](https://github.com/Paulosophy/lab-guide/wiki/People)
 2. Add yourself to Slack (https://hybridecologies.slack.com)
 3. Add building and Invention Studio access: [form](http://citris-uc.org/facilities/building-access-request-form/) (4th floor, 143, and the entrances, NOT 141) (Eric Paulos should be PI/Supervisor here too).
@@ -6,19 +18,9 @@
 6. Ping Sarah Sterman with the following information to add you to our [Lab Website](http://www.hybrid-ecologies.org) - Name, Bio (Markup-able), Bio Photo (a good resolution, thx), Social Media or Website links, etc.
 7. Install printer driver: https://github.com/Paulosophy/lab-guide/wiki/Printers
 8. Complete human subjects research training, if applicable: http://cphs.berkeley.edu/training.html
+9. Join us for lab meeting (SDH 143)! There will be food. Ask for current day/time. (Spring '18: Wednesday, 1-2pm) 
 
-# Graduate Onboarding
-1. Complete general onboarding.
-2. Come to lab meeting (SDH 141). There will be food. Ask for current day/time. (Spring '18: Wednesday, 1-2pm) 
-3. Ping Cesar to add you to the grad-students channel on Slack. 
-4. Ping Eric to add you to our shared Box account.
-
-
-# Undergraduate Onboarding
-1. Complete general onboarding.
-2. Feel free to come by lab meeting. There will be food. Wednesdays at 12pm. 
-
-# Hearst Memorial Access (BiD)
+## Hearst Memorial Access (BiD)
 You must to complete these in order:
 
 1. Find Jennifer Taverbaugh. 298 Hearst Memorial Mining Building (offices to the right of the foyer entrance).

@@ -1,6 +1,3 @@
-### Admin
-* Babara Goto <bgoto@berkeley.edu>
-
 ### PhD Students
 * Cesar Torres <cearto@berkeley.edu> [Homepage](http://www.cearto.com)
 * Christie Dierk <cdierk@berkeley.edu>
@@ -13,10 +10,12 @@
 
 ### Visiting PhD Student
 * Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](http://www.artfordorks.com)
+* Sarah Fox 
 
 
 ### Undergrads (Advised by)
 * Arianna Ninh <ariannaninh@berkeley.edu> --- (Molly)
+* Michael Yang <m.yang@berkeley.edu> --- (Molly)
 * Jasper O'Leary <j.oleary@berkeley.edu> --- (Cesar)
 * Doris Lee <dorislee@berkeley.edu>  [Homepage](http://dorisjunglinlee.com/) --- (Joanne)
 * Ethan Chiou <ethanchiou@berkeley.edu> --- (Tim)

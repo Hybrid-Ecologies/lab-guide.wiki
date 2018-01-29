@@ -11,16 +11,6 @@ Are you a new student that needs to onboard? Check out [our handy on-boarding gu
 #### People
 * [About us](https://github.com/Paulosophy/lab-guide/wiki/People):  A who's who of the Paulos lab.  
 
-#### Research Tools
-* [Sublime & Extensions](https://github.com/Paulosophy/lab-guide/wiki/Sublime) : A very powerful and useful text editor.
-* Zotero : The best research paper tracker
-* LaTeX: A document preparation engine
-* Overleaf: A web-based group-editable LaTeX system.
-    - [Empty CHI template](https://www.overleaf.com/9573250nngjfqswrbrr#/34756603/)
-    - [Toolyard: A collection of useful LaTeX commands.](https://www.overleaf.com/9571211zrxzkkcjzdrq#/34746873/)
-* [3D Modeling](https://github.com/Paulosophy/lab-guide/wiki/3D-Modeling): (SolidWorks, Rhino, MeshMixer)
-* Library : Personal and lab-owned books
-
 #### DIY How-To Guide
 * [IRB](https://github.com/Paulosophy/lab-guide/wiki/IRB)
 * [How to Take Good Pictures](https://github.com/Paulosophy/lab-guide/wiki/How-to-take-good-pictures)
@@ -34,6 +24,15 @@ Are you a new student that needs to onboard? Check out [our handy on-boarding gu
 * [[Supplies & Wishlist|Supplies]]
 * [[GSR Hiring|Funding]]
 * [Label-maker instructions](https://github.com/Paulosophy/lab-guide/wiki/Dymo-LabelManager-PNP)
+
+#### Research Tools
+* [Sublime & Extensions](https://github.com/Paulosophy/lab-guide/wiki/Sublime) : A very powerful and useful text editor.
+* Zotero : The best research paper tracker
+* LaTeX: A document preparation engine
+* Overleaf: A web-based group-editable LaTeX system.
+    - [Empty CHI template](https://www.overleaf.com/9573250nngjfqswrbrr#/34756603/)
+    - [Toolyard: A collection of useful LaTeX commands.](https://www.overleaf.com/9571211zrxzkkcjzdrq#/34746873/)
+* [3D Modeling](https://github.com/Paulosophy/lab-guide/wiki/3D-Modeling): (SolidWorks, Rhino, MeshMixer)
 
 #### Project Pages
 * [[Projects|https://github.com/Paulosophy/lab-guide/wiki/Projects]]

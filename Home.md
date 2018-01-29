@@ -3,9 +3,10 @@
 
 
 Welcome to the lab-guide wiki! Where wonderful things are possible. 
-This wiki is to store information about:
-### Calendar
-[Group Calendar](https://www.google.com/calendar/embed?src=berkeley.edu_ta6q43hi8flf7r7872n6c8al74%40group.calendar.google.com&ctz=America/Los_Angeles )
+This wiki is to store useful lab information.
+
+Are you a new student that needs to onboard? Check out [our handy on-boarding guide!](https://github.com/Paulosophy/lab-guide/wiki/Onboarding)
+
 
 #### People
 * [About us](https://github.com/Paulosophy/lab-guide/wiki/People):  A who's who of the Paulos lab. 

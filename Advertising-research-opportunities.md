@@ -17,6 +17,7 @@ For example:
 * Facebook EE group (??)
 
 > Subject: Call for undergraduate research assistants • Hybrid Ecologies Lab 
+
 > Hi Amy,
 I'm a grad student working with Eric Paulos, and our lab is looking for new undergrads. Would it be possible to share the call for research assistants with the Jacobs mailing list? 
 

@@ -1,6 +1,6 @@
 ### PhD Students
 * Cesar Torres <cearto@berkeley.edu> [Homepage](http://www.cearto.com)
-* Christie Dierk <cdierk@berkeley.edu>
+* Christie Dierk <cdierk@berkeley.edu> [Homepage](http://www.christinedierk.com)
 * Rundong Tian <rutian@berkeley.edu> 
 * Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)
 * Joanne Lo <jlo@berkeley.edu> [Homepage] (http://www.joannelo.com) 

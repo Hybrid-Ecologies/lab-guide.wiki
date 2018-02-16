@@ -29,3 +29,4 @@
 * Ryan Kapur <ryankapur@berkeley.edu> --- (Cesar)
 * Niraj Rao <niraj.a.rao@berkeley.edu> --- (Cesar)
 * Jacqueline Garcia <jackieg.017@berkeley.edu> --- (Cesar)
+* Shayna Kothari <shayna.kothari@berkeley.edu> --- (Sarah)

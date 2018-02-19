@@ -31,3 +31,4 @@
 * Jacqueline Garcia <jackieg.017@berkeley.edu> --- (Cesar)
 * Shayna Kothari <shayna.kothari@berkeley.edu> --- (Sarah)
 * Weiwei Zhang <weiwzhang@berkeley.edu> --- (Sarah)
+* Matthew Joerke <mjoerke@berkeley.edu> --- (Cesar)

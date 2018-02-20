@@ -16,6 +16,11 @@
 ### Undergrads (Advised by)
 * Arianna Ninh <ariannaninh@berkeley.edu> --- (Molly)
 * Michael Yang <m.yang@berkeley.edu> --- (Molly)
+* Shayna Kothari <shayna.kothari@berkeley.edu> --- (Sarah)
+* Weiwei Zhang <weiwzhang@berkeley.edu> --- (Sarah)
+* Matthew Joerke <mjoerke@berkeley.edu> --- (Cesar)
+
+### Alumni
 * Jasper O'Leary <j.oleary@berkeley.edu> --- (Cesar)
 * Doris Lee <dorislee@berkeley.edu>  [Homepage](http://dorisjunglinlee.com/) --- (Joanne)
 * Ethan Chiou <ethanchiou@berkeley.edu> --- (Tim)
@@ -29,6 +34,3 @@
 * Ryan Kapur <ryankapur@berkeley.edu> --- (Cesar)
 * Niraj Rao <niraj.a.rao@berkeley.edu> --- (Cesar)
 * Jacqueline Garcia <jackieg.017@berkeley.edu> --- (Cesar)
-* Shayna Kothari <shayna.kothari@berkeley.edu> --- (Sarah)
-* Weiwei Zhang <weiwzhang@berkeley.edu> --- (Sarah)
-* Matthew Joerke <mjoerke@berkeley.edu> --- (Cesar)

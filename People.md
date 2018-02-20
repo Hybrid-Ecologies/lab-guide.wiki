@@ -2,14 +2,10 @@
 * Cesar Torres <cearto@berkeley.edu> [Homepage](http://www.cearto.com)
 * Christie Dierk <cdierk@berkeley.edu> [Homepage](http://www.christinedierk.com)
 * Rundong Tian <rutian@berkeley.edu> 
-* Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)
-* Joanne Lo <jlo@berkeley.edu> [Homepage] (http://www.joannelo.com) 
-* James Pierce <pierjam@gmail.com>
 * Sarah Sterman <ssterman@berkeley.edu>
 * Molly Nicholas <molecule@berkeley.edu> [Homepage](https://molecule.github.io/)
 
 ### Visiting PhD Student
-* Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](http://www.artfordorks.com)
 * Sarah Fox 
 
 
@@ -20,7 +16,13 @@
 * Weiwei Zhang <weiwzhang@berkeley.edu> --- (Sarah)
 * Matthew Joerke <mjoerke@berkeley.edu> --- (Cesar)
 
-### Alumni
+### Alumni (Grads)
+* Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)
+* Joanne Lo <jlo@berkeley.edu> [Homepage] (http://www.joannelo.com) 
+* James Pierce <pierjam@gmail.com>
+* Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](http://www.artfordorks.com)
+
+### Alumni (Undergrads)
 * Jasper O'Leary <j.oleary@berkeley.edu> --- (Cesar)
 * Doris Lee <dorislee@berkeley.edu>  [Homepage](http://dorisjunglinlee.com/) --- (Joanne)
 * Ethan Chiou <ethanchiou@berkeley.edu> --- (Tim)

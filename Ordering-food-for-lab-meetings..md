@@ -9,9 +9,7 @@
 # Details
 1. Prepare order.
     - Log into Caviar (owned by Square). Email account is paulosophy464@gmail.com. Contact Molly (molecule@) for the password information. Order confirmation will be sent to paulosophy464@ so if you need to check, that's where to check.
-    - **Be sure to give at least 24 hours advance notice.** This was requested specifically by A-Niesha, so please do this!
-    - Email A-Niesha Sapp and Reginald Madison to let them know our order will be delivered to the 3rd floor Tech Museum office.
-    - A-Niesha's contact info: Work cell is 510-981-9371. Personal 510-697-7277.
+    - **Update the contact information to be your phone number.**
  
 
 2. Fill out ENT form, and get Eric's signature.

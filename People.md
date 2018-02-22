@@ -15,6 +15,7 @@
 * Shayna Kothari <shayna.kothari@berkeley.edu> --- (Sarah)
 * Weiwei Zhang <weiwzhang@berkeley.edu> --- (Sarah)
 * Matthew Joerke <mjoerke@berkeley.edu> --- (Cesar)
+* Farhan Ahmed <farhanahmed@berkeley.edu ---(Christine)
 
 ### Alumni (Grads)
 * Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)

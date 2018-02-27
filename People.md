@@ -17,6 +17,7 @@
 * Matthew Joerke <mjoerke@berkeley.edu> --- (Cesar)
 * Farhan Ahmed farhanahmed@berkeley.edu ---(Christine)
 * Shivani Kishnani <shivanik@berkeley.edu>--- (Molly)
+* Tiffany Chien <tiffany_chien@berkeley.edu> --- (Sarah)
 
 ### Alumni (Grads)
 * Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)

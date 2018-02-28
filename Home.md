@@ -24,6 +24,7 @@ Are you a new student that needs to onboard? Check out [our handy on-boarding gu
 * [[Supplies & Wishlist|Supplies]]
 * [[GSR Hiring|Funding]]
 * [Label-maker instructions](https://github.com/Paulosophy/lab-guide/wiki/Dymo-LabelManager-PNP)
+* [Github Intro]()
 
 #### Research Tools
 * [Sublime & Extensions](https://github.com/Paulosophy/lab-guide/wiki/Sublime) : A very powerful and useful text editor.

@@ -18,6 +18,7 @@
 * Farhan Ahmed farhanahmed@berkeley.edu ---(Christine)
 * Shivani Kishnani <shivanik@berkeley.edu>--- (Molly)
 * Tiffany Chien <tiffany_chien@berkeley.edu> --- (Sarah)
+* Viraj Attre <v.attre@berkeley.edu? --- (Molly)
 
 ### Alumni (Grads)
 * Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)

@@ -10,14 +10,14 @@
 
 
 ### Undergrads (Advised by)
-* Arianna Ninh <ariannaninh@berkeley.edu> --- (Molly)
-* Michael Yang <m.yang@berkeley.edu> --- (Molly)
-* Shayna Kothari <shayna.kothari@berkeley.edu> --- (Sarah)
+* Arianna Ninh <ariannaninh@berkeley.edu> (trained) --- (Molly)
+* Michael Yang <m.yang@berkeley.edu> (trained) --- (Molly)
+* Shayna Kothari <shayna.kothari@berkeley.edu> (trained) --- (Sarah)
 * Weiwei Zhang <weiwzhang@berkeley.edu> --- (Sarah)
-* Matthew Joerke <mjoerke@berkeley.edu> --- (Cesar)
+* Matthew Joerke <mjoerke@berkeley.edu> (trained) --- (Cesar)
 * Farhan Ahmed farhanahmed@berkeley.edu ---(Christine)
-* Shivani Kishnani <shivanik@berkeley.edu>--- (Molly)
-* Tiffany Chien <tiffany_chien@berkeley.edu> --- (Sarah)
+* Shivani Kishnani <shivanik@berkeley.edu> (trained) --- (Molly)
+* Tiffany Chien <tiffany_chien@berkeley.edu> (trained) --- (Sarah)
 * Viraj Attre <v.attre@berkeley.edu> --- (Molly)
 
 ### Alumni (Grads)

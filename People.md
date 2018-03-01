@@ -10,6 +10,7 @@
 
 
 ### Undergrads (Advised by)
+* Advaita Patel <advaita@berkeley.edu> --- (Cesar)
 * Arianna Ninh <ariannaninh@berkeley.edu> (trained) --- (Molly)
 * Michael Yang <m.yang@berkeley.edu> (trained) --- (Molly)
 * Shayna Kothari <shayna.kothari@berkeley.edu> (trained) --- (Sarah)

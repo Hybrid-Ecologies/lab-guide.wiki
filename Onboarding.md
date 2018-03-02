@@ -14,7 +14,9 @@
 1. Add yourself and your advisor/mentor to the [People page](https://github.com/Paulosophy/lab-guide/wiki/People)
 2. Add yourself to Slack (https://hybridecologies.slack.com)
 3. Add building and Invention Studio access: [form](http://citris-uc.org/facilities/building-access-request-form/) (4th floor, 143, and the entrances, NOT 141) (Eric Paulos should be PI/Supervisor here too).
-5. If you will be using the lab, sign up for [Invention Lab Training with Chris](http://invent.citris-uc.org/about/calendar/).
+  - Once you submit the request, you will be scheduled for a safety training for 143 SDH. 
+  - Once you've completed the 143 safety training, your room access approval will be processed and you'll have card-key access to the lab.
+5. If you will be using the Invention lab (next door, 141 Sutardja Dai), sign up for [Invention Lab Training with Chris](http://invent.citris-uc.org/about/calendar/).
 6. Ping Sarah Sterman with the following information to add you to our [Lab Website](http://www.hybrid-ecologies.org) - Name, Bio (Markup-able), Bio Photo (a good resolution, thx), Social Media or Website links, etc.
 7. Install printer driver: https://github.com/Paulosophy/lab-guide/wiki/Printers
 8. Complete human subjects research training, if applicable: http://cphs.berkeley.edu/training.html

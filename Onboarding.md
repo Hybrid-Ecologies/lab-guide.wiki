@@ -11,7 +11,7 @@
 6. Get access to [Hearst Memorial building](https://github.com/Paulosophy/lab-guide/wiki/Onboarding#hearst-memorial-access-bid)
 
 ## General onboarding
-1. Add yourself and your advisor/mentor to the [People page](https://github.com/Paulosophy/lab-guide/wiki/People)
+1. Add yourself and your advisor/mentor to the [People page](https://github.com/Paulosophy/lab-guide/wiki/People). You have likely NOT been safety trained, so that column should say "no".
 2. Add yourself to Slack (https://hybridecologies.slack.com)
 3. Add building and Invention Studio access: [form](http://citris-uc.org/facilities/building-access-request-form/) (4th floor, 143, and the entrances, NOT 141) (Eric Paulos should be PI/Supervisor here too).
   - Once you submit the request, you will be scheduled for a safety training for 143 SDH. 

@@ -10,16 +10,18 @@
 
 
 ### Undergrads (Advised by)
-* Advaita Patel <advaita@berkeley.edu> --- (Cesar)
-* Arianna Ninh <ariannaninh@berkeley.edu> (trained) --- (Molly)
-* Michael Yang <m.yang@berkeley.edu> (trained) --- (Molly)
-* Shayna Kothari <shayna.kothari@berkeley.edu> (trained) --- (Sarah)
-* Weiwei Zhang <weiwzhang@berkeley.edu> --- (Sarah)
-* Matthew Joerke <mjoerke@berkeley.edu> (trained) --- (Cesar)
-* Farhan Ahmed farhanahmed@berkeley.edu ---(Christine)
-* Shivani Kishnani <shivanik@berkeley.edu> (trained) --- (Molly)
-* Tiffany Chien <tiffany_chien@berkeley.edu> (trained) --- (Sarah)
-* Viraj Attre <v.attre@berkeley.edu> --- (Molly)
+| Name | Email | Safety Trained?| Advised by |
+|:---|:---:|---:|---:|
+| Advaita Patel | advaita@berkeley.edu | yes | Cesar |
+| Arianna Ninh | ariannaninh@berkeley.edu | yes | Molly |
+| Michael Yang | m.yang@berkeley.edu | yes | Molly |
+| Shayna Kothari | shayna.kothari@berkeley.edy | yes | Sarah |
+| Weiwei Zhang | weiwzhang@berkeley.edu | no | Sarah |
+| Matthew Joerke | mjoerke@berkeley.edu | yes | Cesar |
+| Farhan Ahmed | farhanahmed@berkeley.edu | no | Christine |
+| Shivani Kishnani | shivanik@berkeley.edu | yes | Molly |
+| Tiffany Chien | tiffany_chien@berkeley.edu | yes | Sarah |
+| Viraj Attre | v.attre@berkeley.edu | no | Molly |
 
 ### Alumni (Grads)
 * Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)

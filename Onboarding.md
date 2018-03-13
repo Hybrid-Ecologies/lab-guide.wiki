@@ -2,6 +2,7 @@
 
 ## Undergraduate Onboarding
 1. Complete general onboarding.
+2. Add yourself to the following slack channels: #undergrads, #events, #research
 
 ## Graduate Onboarding
 1. Complete general onboarding.
@@ -12,7 +13,7 @@
 
 ## General onboarding
 1. Add yourself and your advisor/mentor to the [People page](https://github.com/Paulosophy/lab-guide/wiki/People). You have likely NOT been safety trained, so that column should say "no".
-2. Add yourself to Slack (https://hybridecologies.slack.com)
+2. Add yourself to Slack (https://hybridecologies.slack.com). 
 3. Add building and Invention Studio access: [form](http://citris-uc.org/facilities/building-access-request-form/) (4th floor, 143, and the entrances, NOT 141) (Eric Paulos should be PI/Supervisor here too).
   - Once you submit the request, you will be scheduled for a safety training for 143 SDH. 
   - Once you've completed the 143 safety training, your room access approval will be processed and you'll have card-key access to the lab.
@@ -20,7 +21,17 @@
 6. Ping Sarah Sterman with the following information to add you to our [Lab Website](http://www.hybrid-ecologies.org) - Name, Bio (Markup-able), Bio Photo (a good resolution, thx), Social Media or Website links, etc.
 7. Install printer driver: https://github.com/Paulosophy/lab-guide/wiki/Printers
 8. Complete human subjects research training, if applicable: http://cphs.berkeley.edu/training.html
-9. Join us for lab meeting (SDH 143)! There will be food. Ask for current day/time. (Spring '18: Wednesday, 1-2pm) 
+9. Join us for lab meeting* (SDH 143)! There will be food. 
+
+## Lab meeting schedule (Spring '18: Wednesday, 1-2pm) 
+* Mar 14 - Only Grads
+* Mar 21 - Only Grads
+* Mar 28 - Cancelled (Spring break)
+* Apr 4 - Only Grads
+* Apr 11 - Only Grads
+* Apr 18 - Open Lab (all invited)
+* Apr 25 - Cancelled (CHI)
+* May 2 - Open Lab (all invited).
 
 ## Hearst Memorial Access (BiD)
 You must to complete these in order:

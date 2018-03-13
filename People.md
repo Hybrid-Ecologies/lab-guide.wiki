@@ -22,6 +22,7 @@
 | Shivani Kishnani | shivanik@berkeley.edu | yes | Molly |
 | Tiffany Chien | tiffany_chien@berkeley.edu | yes | Sarah |
 | Viraj Attre | v.attre@berkeley.edu | no | Molly |
+| Tony Zhao | tonyzhao@berkeley.edu | no | Cesar|
 
 ### Alumni (Grads)
 * Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)

@@ -2,6 +2,7 @@ bearbuy.is.berkeley.edu
 
 # Ordering from the catalog
 TBA later (you can kind of figure it out yourself)
+Important: Assign the cart to Ravnit! (Or the current admin helping us). If it goes to Eric it disappears into the ether, but Ravnit can ping him for the info she needs if you assign it to him.
 
 #  Creating a non-catalog order
 Once in bearbuy click non-catalog form at the bottom of the screen. 

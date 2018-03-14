@@ -1,7 +1,7 @@
 # Direct links
 
-[http://blu.berkeley.edu/](http://blu.berkeley.edu/)
-[http://bearbuy.is.berkeley.edu](http://bearbuy.is.berkeley.edu)
+- [http://blu.berkeley.edu/](http://blu.berkeley.edu/)
+- [http://bearbuy.is.berkeley.edu](http://bearbuy.is.berkeley.edu)
 
 # Ordering from the catalog
 TBA later (you can kind of figure it out yourself)

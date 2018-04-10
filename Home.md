@@ -11,13 +11,13 @@ Are you a new student that needs to onboard? Check out [our handy on-boarding gu
 * [About us](https://github.com/Paulosophy/lab-guide/wiki/People):  A who's who of the Paulos lab.  
 
 #### DIY How-To Guide General
-* [IRB](https://github.com/Paulosophy/lab-guide/wiki/IRB)
+* [How to Take Good Pictures](https://github.com/Paulosophy/lab-guide/wiki/How-to-take-good-pictures)
 * [Print and Scan](https://github.com/Paulosophy/lab-guide/wiki/Printers) (2D, 3D, 4D)
 * [Label-maker instructions](https://github.com/Paulosophy/lab-guide/wiki/Dymo-LabelManager-PNP)
 * [Github Intro](https://github.com/Paulosophy/lab-guide/wiki/How-to-GitHub)
 
 #### DIY How-To Guide Grads
-* [How to Take Good Pictures](https://github.com/Paulosophy/lab-guide/wiki/How-to-take-good-pictures)
+* [IRB](https://github.com/Paulosophy/lab-guide/wiki/IRB)
 * [Submit an order through BearBuy](https://github.com/Paulosophy/lab-guide/wiki/BearBuy)
 * [Conference info](https://github.com/Paulosophy/lab-guide/wiki/Conference-info) (Reviewing, etc..)
 * [Reimbursement Process](https://github.com/Paulosophy/lab-guide/wiki/Reimbursements) (Flights, supplies, etc...)

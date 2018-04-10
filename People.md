@@ -21,8 +21,8 @@
 | Farhan Ahmed | farhanahmed@berkeley.edu | ✗ | ✓ | Christine |
 | Shivani Kishnani | shivanik@berkeley.edu | ✓ | ✗ | Molly |
 | Tiffany Chien | tiffany_chien@berkeley.edu | ✓ | ✗ |Sarah |
-| Viraj Attre | v.attre@berkeley.edu | no | ✓ | Molly |
-| Tony Zhao | tonyzhao@berkeley.edu | no | ✓ | Cesar|
+| Viraj Attre | v.attre@berkeley.edu | ✗ | ✓ | Molly |
+| Tony Zhao | tonyzhao@berkeley.edu | ✗ | ✓ | Cesar|
 
 ### Alumni (Grads)
 * Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)

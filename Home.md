@@ -7,24 +7,25 @@ This wiki is to store useful lab information.
 
 Are you a new student that needs to onboard? Check out [our handy on-boarding guide!](https://github.com/Paulosophy/lab-guide/wiki/Onboarding)
 
-
 #### People
 * [About us](https://github.com/Paulosophy/lab-guide/wiki/People):  A who's who of the Paulos lab.  
 
-#### DIY How-To Guide
+#### DIY How-To Guide General
 * [IRB](https://github.com/Paulosophy/lab-guide/wiki/IRB)
+* [Print and Scan](https://github.com/Paulosophy/lab-guide/wiki/Printers) (2D, 3D, 4D)
+* [Label-maker instructions](https://github.com/Paulosophy/lab-guide/wiki/Dymo-LabelManager-PNP)
+* [Github Intro](https://github.com/Paulosophy/lab-guide/wiki/How-to-GitHub)
+
+#### DIY How-To Guide Grads
 * [How to Take Good Pictures](https://github.com/Paulosophy/lab-guide/wiki/How-to-take-good-pictures)
 * [Submit an order through BearBuy](https://github.com/Paulosophy/lab-guide/wiki/BearBuy)
 * [Conference info](https://github.com/Paulosophy/lab-guide/wiki/Conference-info) (Reviewing, etc..)
 * [Reimbursement Process](https://github.com/Paulosophy/lab-guide/wiki/Reimbursements) (Flights, supplies, etc...)
 * [Travel](https://github.com/Paulosophy/lab-guide/wiki/Booking-travel)
 * [Order Food for Lab Meetings](https://github.com/Paulosophy/lab-guide/wiki/Ordering-food-for-lab-meetings.)
-* [Print and Scan](https://github.com/Paulosophy/lab-guide/wiki/Printers) (2D, 3D, 4D)
 * [Pass HCI Prelims](https://github.com/Paulosophy/lab-guide/wiki/Prelims) 
 * [[Supplies & Wishlist|Supplies]]
 * [[GSR Hiring|Funding]]
-* [Label-maker instructions](https://github.com/Paulosophy/lab-guide/wiki/Dymo-LabelManager-PNP)
-* [Github Intro](https://github.com/Paulosophy/lab-guide/wiki/How-to-GitHub)
 
 #### Research Tools
 * [Sublime & Extensions](https://github.com/Paulosophy/lab-guide/wiki/Sublime) : A very powerful and useful text editor.

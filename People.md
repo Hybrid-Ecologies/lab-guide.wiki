@@ -11,7 +11,7 @@
 
 ### Undergrads (Supervised by)
 | Name | Email | Safety Trained?| [HEL Profile?](http://www.hybrid-ecologies.org/people) | Supervised by |
-|:---|:---:|---:|---:|
+|:---|:---:|---:|---:|---:|
 | Advaita Patel | advaita@berkeley.edu | ✓ | ✗ | Cesar |
 | Arianna Ninh | ariannaninh@berkeley.edu | ✓ | ✗ | Molly |
 | Michael Yang | m.yang@berkeley.edu | ✓ | ✗ | Molly |

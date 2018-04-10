@@ -9,20 +9,20 @@
 * Sarah Fox 
 
 
-### Undergrads (Advised by)
-| Name | Email | Safety Trained?| Advised by |
+### Undergrads (Supervised by)
+| Name | Email | Safety Trained?| [HEL Profile?](http://www.hybrid-ecologies.org/people) | Supervised by |
 |:---|:---:|---:|---:|
-| Advaita Patel | advaita@berkeley.edu | yes | Cesar |
-| Arianna Ninh | ariannaninh@berkeley.edu | yes | Molly |
-| Michael Yang | m.yang@berkeley.edu | yes | Molly |
-| Shayna Kothari | shayna.kothari@berkeley.edy | yes | Sarah |
-| Weiwei Zhang | weiwzhang@berkeley.edu | no | Sarah |
-| Matthew Joerke | mjoerke@berkeley.edu | yes | Cesar |
-| Farhan Ahmed | farhanahmed@berkeley.edu | no | Christine |
-| Shivani Kishnani | shivanik@berkeley.edu | yes | Molly |
-| Tiffany Chien | tiffany_chien@berkeley.edu | yes | Sarah |
-| Viraj Attre | v.attre@berkeley.edu | no | Molly |
-| Tony Zhao | tonyzhao@berkeley.edu | no | Cesar|
+| Advaita Patel | advaita@berkeley.edu | ✓ | ✗ | Cesar |
+| Arianna Ninh | ariannaninh@berkeley.edu | ✓ | ✗ | Molly |
+| Michael Yang | m.yang@berkeley.edu | ✓ | ✗ | Molly |
+| Shayna Kothari | shayna.kothari@berkeley.edy | ✓ | ✗ | Sarah |
+| Weiwei Zhang | weiwzhang@berkeley.edu | no | ✗ | Sarah |
+| Matthew Joerke | mjoerke@berkeley.edu | ✓ | ✗ | Cesar |
+| Farhan Ahmed | farhanahmed@berkeley.edu | no | ✓ | Christine |
+| Shivani Kishnani | shivanik@berkeley.edu | ✓ | ✗ | Molly |
+| Tiffany Chien | tiffany_chien@berkeley.edu | ✓ | ✗ |Sarah |
+| Viraj Attre | v.attre@berkeley.edu | no | ✓ | Molly |
+| Tony Zhao | tonyzhao@berkeley.edu | no | ✓ | Cesar|
 
 ### Alumni (Grads)
 * Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)

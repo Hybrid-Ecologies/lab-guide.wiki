@@ -16,9 +16,9 @@
 | Arianna Ninh | ariannaninh@berkeley.edu | ✓ | ✗ | Molly |
 | Michael Yang | m.yang@berkeley.edu | ✓ | ✗ | Molly |
 | Shayna Kothari | shayna.kothari@berkeley.edy | ✓ | ✗ | Sarah |
-| Weiwei Zhang | weiwzhang@berkeley.edu | no | ✗ | Sarah |
+| Weiwei Zhang | weiwzhang@berkeley.edu | ✗ | ✗ | Sarah |
 | Matthew Joerke | mjoerke@berkeley.edu | ✓ | ✗ | Cesar |
-| Farhan Ahmed | farhanahmed@berkeley.edu | no | ✓ | Christine |
+| Farhan Ahmed | farhanahmed@berkeley.edu | ✗ | ✓ | Christine |
 | Shivani Kishnani | shivanik@berkeley.edu | ✓ | ✗ | Molly |
 | Tiffany Chien | tiffany_chien@berkeley.edu | ✓ | ✗ |Sarah |
 | Viraj Attre | v.attre@berkeley.edu | no | ✓ | Molly |

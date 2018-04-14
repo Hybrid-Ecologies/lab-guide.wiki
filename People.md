@@ -24,6 +24,7 @@
 | Viraj Attre | v.attre@berkeley.edu | ✗ | ✓ | Molly |
 | Tony Zhao | tonyzhao@berkeley.edu | ✗ | ✓ | Cesar|
 | Emily Hill | kira13zyh@berkeley.edu | ✗ | ✗ | Cesar|
+| Tina Taleb| tinataleb@berkeley.edu | ✗ | ✗ | Cesar|
 
 ### Alumni (Grads)
 * Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)

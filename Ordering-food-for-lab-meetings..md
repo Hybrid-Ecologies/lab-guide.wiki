@@ -18,8 +18,8 @@
     - [ENT forms also available on our Box account.](https://berkeley.box.com/s/vq0i2hv87wxf5w9ru6fjrzotuj407s9f)
     - [ENT (Entertainment Reimbursement Form) forms also available from the ERSO intranet.](http://www.erso.berkeley.edu/erso/content/entertainment-resources#Forms)
 
-3. Get invoice from Ravnit.
-    - Caviar/Square will automatically send the invoice to Ravnit, who will forward it to the paulosophy464@gmail account. You will need to log in and get it in order to upload it to ERSO (next step).
+3. Get itemized receipt.
+    - Log into caviar, and save the itemized receipt as a pdf.
 
-4. Upload invoice and ENT form to [ERSO](https://www.erso.berkeley.edu/ersoapp/people/10816/entertaintment_requests/new?tab=submit_request) for processing.
+4. Upload receipt and ENT form to [ERSO](https://www.erso.berkeley.edu/ersoapp/people/10816/entertaintment_requests/new?tab=submit_request) for processing.
     - See the [Reimbursements page](https://github.com/Paulosophy/lab-guide/wiki/Reimbursements) for more details if you need.

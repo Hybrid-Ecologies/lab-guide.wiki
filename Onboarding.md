@@ -19,9 +19,9 @@
   - Once you've completed the 143 safety training, your room access approval will be processed and you'll have card-key access to the lab.
 5. If you will be using the Invention lab (next door, 141 Sutardja Dai), sign up for [Invention Lab Training with Chris](http://invent.citris-uc.org/about/calendar/).
 6. Ping Sarah Sterman with the following information to add you to our [Lab Website](http://www.hybrid-ecologies.org) - Name, Bio (Markup-able), Bio Photo (a good resolution, thx), Social Media or Website links, etc.
-7. Install printer driver for xerox phasor 6180. Plug in your computer via usb for it to set up automatically.
-8. Complete human subjects research training, if applicable: http://cphs.berkeley.edu/training.html
-9. Download and install cisco vpn.
+7. Install printer driver for Xerox Phasor 6180. Plug in your computer via usb for it to set up automatically. The printer is located next to the lab television.
+8. Download and install [CISCO VPN](https://software.berkeley.edu/cisco-vpn). You will need this to access papers from off-campus.
+9. Complete human subjects research training, if applicable: http://cphs.berkeley.edu/training.html
 10. Join us for lab meeting* (SDH 143)! There will be food. 
 
 ## Lab meeting schedule (Spring '18: Wednesday, 1-2pm) 

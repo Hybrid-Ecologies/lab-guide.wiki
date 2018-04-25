@@ -21,7 +21,8 @@
 6. Ping Sarah Sterman with the following information to add you to our [Lab Website](http://www.hybrid-ecologies.org) - Name, Bio (Markup-able), Bio Photo (a good resolution, thx), Social Media or Website links, etc.
 7. Install printer driver for xerox phasor 6180. Plug in your computer via usb for it to set up automatically.
 8. Complete human subjects research training, if applicable: http://cphs.berkeley.edu/training.html
-9. Join us for lab meeting* (SDH 143)! There will be food. 
+9. Download and install cisco vpn.
+10. Join us for lab meeting* (SDH 143)! There will be food. 
 
 ## Lab meeting schedule (Spring '18: Wednesday, 1-2pm) 
 * Mar 14 - Only Grads

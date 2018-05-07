@@ -18,10 +18,8 @@
 | Shayna Kothari | shayna.kothari@berkeley.edy | ✓ | ✗ | Sarah |
 | Weiwei Zhang | weiwzhang@berkeley.edu | ✗ | ✗ | Sarah |
 | Matthew Joerke | mjoerke@berkeley.edu | ✓ | ✗ | Cesar |
-| Farhan Ahmed | farhanahmed@berkeley.edu | ✗ | ✓ | Christine |
 | Shivani Kishnani | shivanik@berkeley.edu | ✓ | ✗ | Molly |
 | Tiffany Chien | tiffany_chien@berkeley.edu | ✓ | ✗ |Sarah |
-| Viraj Attre | v.attre@berkeley.edu | ✗ | ✓ | Molly |
 | Tony Zhao | tonyzhao@berkeley.edu | ✗ | ✓ | Cesar|
 | Emily Hill | kira13zyh@berkeley.edu | ✗ | ✗ | Cesar|
 | Tina Taleb| tinataleb@berkeley.edu | ✗ | ✗ | Cesar|
@@ -34,6 +32,8 @@
 * Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](http://www.artfordorks.com)
 
 ### Alumni (Undergrads)
+* Viraj Attre <v.attre@berkeley.edu> --- (Molly)
+* Farhan Ahmed <farhanahmed@berkeley.edu> --- (Christine)
 * Jasper O'Leary <j.oleary@berkeley.edu> --- (Cesar)
 * Doris Lee <dorislee@berkeley.edu>  [Homepage](http://dorisjunglinlee.com/) --- (Joanne)
 * Ethan Chiou <ethanchiou@berkeley.edu> --- (Tim)

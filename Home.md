@@ -19,13 +19,13 @@ Are you a new student that needs to onboard? Check out [our handy on-boarding gu
 
 #### DIY How-To Guide Grads
 * [IRB](https://github.com/Paulosophy/lab-guide/wiki/IRB)
-* [Submit an order through BearBuy](https://github.com/Paulosophy/lab-guide/wiki/BearBuy)
 * [Conference info](https://github.com/Paulosophy/lab-guide/wiki/Conference-info) (Reviewing, etc..)
 * [Reimbursement Process](https://github.com/Paulosophy/lab-guide/wiki/Reimbursements) (Flights, supplies, etc...)
 * [Travel](https://github.com/Paulosophy/lab-guide/wiki/Booking-travel)
 * [Order Food for Lab Meetings](https://github.com/Paulosophy/lab-guide/wiki/Ordering-food-for-lab-meetings.)
 * [Pass HCI Prelims](https://github.com/Paulosophy/lab-guide/wiki/Prelims) 
-* [[Supplies & Wishlist|Supplies]]
+* [Supplies & Wishlist](https://github.com/Hybrid-Ecologies/lab-guide/wiki/Lab-Supplies---Ordering-and-Planning)
+* [Submit an order through BearBuy](https://github.com/Paulosophy/lab-guide/wiki/BearBuy) (This is usually annoying - suggest not doing it).
 * [[GSR Hiring|Funding]]
 
 #### Research Tools

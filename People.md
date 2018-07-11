@@ -14,7 +14,6 @@
 |:---|:---:|---:|---:|---:|
 | Advaita Patel | advaita@berkeley.edu | ✓ | ✗ | Cesar |
 | Arianna Ninh | ariannaninh@berkeley.edu | ✓ | ✗ | Molly |
-| Michael Yang | m.yang@berkeley.edu | ✓ | ✗ | Molly |
 | Shayna Kothari | shayna.kothari@berkeley.edy | ✓ | ✗ | Sarah |
 | Weiwei Zhang | weiwzhang@berkeley.edu | ✗ | ✗ | Sarah |
 | Matthew Joerke | mjoerke@berkeley.edu | ✓ | ✗ | Cesar |
@@ -32,6 +31,7 @@
 * Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](http://www.artfordorks.com)
 
 ### Alumni (Undergrads)
+* Michael Yang <m.yang@berkeley.edu> --- (Molly)
 * Viraj Attre <v.attre@berkeley.edu> --- (Molly)
 * Farhan Ahmed <farhanahmed@berkeley.edu> --- (Christine)
 * Jasper O'Leary <j.oleary@berkeley.edu> --- (Cesar)

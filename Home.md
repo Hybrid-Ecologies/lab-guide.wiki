@@ -16,7 +16,7 @@ Are you a new student that needs to onboard? Check out [our handy on-boarding gu
 * [Label-maker instructions](https://github.com/Paulosophy/lab-guide/wiki/Dymo-LabelManager-PNP)
 * [Github Intro](https://github.com/Paulosophy/lab-guide/wiki/How-to-GitHub)
 * [Onboarding](https://github.com/Hybrid-Ecologies/lab-guide/wiki/Onboarding)
-* [Printer setup]()
+* [Printer setup](https://github.com/Hybrid-Ecologies/lab-guide/wiki/143-printer-setup)
 
 #### DIY How-To Guide Grads
 * [IRB](https://github.com/Paulosophy/lab-guide/wiki/IRB)

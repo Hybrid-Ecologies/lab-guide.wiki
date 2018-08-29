@@ -23,6 +23,8 @@
 8. Download and install [CISCO VPN](https://software.berkeley.edu/cisco-vpn). You will need this to access papers from off-campus.
 9. Complete human subjects research training, if applicable: http://cphs.berkeley.edu/training.html
 10. Join us for lab meeting* (SDH 143)! There will be food. 
+11. Setup the 143 printer on your computer. 
+
 
 ## Lab meeting schedule (Spring '18: Wednesday, 1-2pm) 
 * Mar 14 - Only Grads

@@ -10,6 +10,7 @@
 4. Ping Eric to add you to our shared Box account.
 5. Ping Molly (molecule@) to get the lab email account password (paulosophy464@gmail.com)
 6. Get access to [Hearst Memorial building](https://github.com/Paulosophy/lab-guide/wiki/Onboarding#hearst-memorial-access-bid)
+7. Request [access to Sutardja Dai Hall.](http://citris-uc.org/facilities/building-access-request-form/). You will need to pay a $10 processing fee but Eric will reimburse you! Contact him for the fund to use in order to get reimbursed. Card type: key card. Rooms: Entry door, Invention Lab (141),  Invention Studio (143).
 
 ## General onboarding
 1. Add yourself and your advisor/mentor to the [People page](https://github.com/Paulosophy/lab-guide/wiki/People). You have likely NOT been safety trained, so that column should say "no".

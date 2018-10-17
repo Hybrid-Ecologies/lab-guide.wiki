@@ -17,7 +17,7 @@ On ERSO, the line item description for user study reimbursements should be in th
 
 > User study reimbursement (PROJECT NAME, Protocol number: PROTOCOL #). This is NOT PARTICIPANT SUPPORT but PAYMENTS TO HUMAN SUBJECTS.  If there are any questions as to how to process this, please contact Miriam Kader: mkader@berkeley.edu, 510-643-9665
 
-See an example of a correctly filled out form [here](https://www.dropbox.com/s/1oxq1rkvnwwbrpe/Screenshot%202018-10-17%2010.12.59.png?dl=0).
+See an example of a correctly filled out form [here](https://www.dropbox.com/s/7hx6qtqbwiz5dod/Screenshot%202018-10-17%2010.20.03.png?dl=0).
 
 ### Entertainment
 For Entertainment Forms (Food) select Entertainment Reimbursement Form under [the Forms Tab here](http://www.erso.berkeley.edu/erso/content/entertainment-resources#Forms). [ENT form](https://berkeley.box.com/s/vq0i2hv87wxf5w9ru6fjrzotuj407s9f) also available here in our box account.

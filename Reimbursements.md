@@ -1,17 +1,25 @@
-### Contact
+## Contact
 Currently, our $ADMIN=Ravnit Plaha ravnit@citris-uc.org
 
-### Overview of process
+## General overview of process
 1. Fill out forms, if relevant (see below).
-2. Upload receipts
-3. Email Ravnit w/ info from Eric about what fund to use.
+2. Upload receipts to ERSO.
 
-### Detailed instructions for uploading receipts
+## Detailed instructions for uploading receipts
  
-##### Payment forms
+### Payment forms
+Use this process if you want to get reimbursed for purchasing something for the lab. Everything *except* for "Entertainment" costs goes here: research supplies, user study payments, etc.
+
 To process Payments, no forms are needed. Go to [the ERSO intranet, and select "Payment" as the option.](https://www.erso.berkeley.edu/ersoapp/home/index) Fill out the details as appropriate, and update your Excel spreadsheet so Ravnit can track things as they go through ERSO.
 
-##### Entertainment
+**To get reimbursed for user study payments:**
+On ERSO, the line item description for user study reimbursements should be in this format:
+
+> User study reimbursement (PROJECT NAME, Protocol number: PROTOCOL #). This is NOT PARTICIPANT SUPPORT but PAYMENTS TO HUMAN SUBJECTS.  If there are any questions as to how to process this, please contact Miriam Kader: mkader@berkeley.edu, 510-643-9665
+
+See an example of a correctly filled out form [here](https://www.dropbox.com/s/1oxq1rkvnwwbrpe/Screenshot%202018-10-17%2010.12.59.png?dl=0).
+
+### Entertainment
 For Entertainment Forms (Food) select Entertainment Reimbursement Form under [the Forms Tab here](http://www.erso.berkeley.edu/erso/content/entertainment-resources#Forms). [ENT form](https://berkeley.box.com/s/vq0i2hv87wxf5w9ru6fjrzotuj407s9f) also available here in our box account.
 
 1. For each event/meeting, add the receipt(s) and attendee list (if you don't fit them on the ENT form in the spaces provided) to make one PDF, per event. 
@@ -22,19 +30,12 @@ For Entertainment Forms (Food) select Entertainment Reimbursement Form under [th
 To see an example, look at the Entertainment Template: [Entertainment Form Template + Receipts](https://drive.google.com/file/d/0B0E6eI7L0rH9ZkU3aGxVX0gtRDQ/view) 
 Note: If you don't have access to the BOX link above, you'll need to request access to the BOX drive from Eric Paulos.
 
-##### Travel
+### Travel
 For Travel forms (rental car, travel, car miles, Uber, Hotel stay, incidentals) visit [ERSO's travel resources](http://www.erso.berkeley.edu/erso/content/travel-resources#Forms) and select the form applicable to your travel expenses (Continental Vs. Non-Continental). 
 
-Please complete the forms for your specific reimbursement on the computer: Name, work address, work number, please input Employee or Student ID, specify the Trip/Business purpose be as descriptive as possible. eg. See Travel Template:  [Domestic Travel Continental Reimbursement Form](https://docs.google.com/spreadsheets/d/1kMvmSU6_xnchCeHsZMPWVKGAYTeeHbzSZrmu-PVs5W4/edit#gid=1334716575). Total $ requested should populate once all values have been inserted. Sign and date the form. 
-
-##### Upload receipts
-Upload the form (Travel & Entertainment Only) and the receipts into ERSO intranet by visiting [this website](https://www.erso.berkeley.edu/ersoapp) and selecting the service you are submitting a form for: the service could be Entertainment, Payment, Purchase, or Travel. 
-
-Select Eric Paulos as the PI, input your name under Payee name, enter EID, SID or Vendor ID, input the business purpose, input amount requested, attach the files (Forms & Receipts depending upon what type of reimbursement you are requesting, payment requests do not require a Form, only Travel & Entertainment require a form).
-
-Please make sure to have Eric tell you what fund these charges should be applied to, an email stating this would be much appreciated, attached as a file along with any necessary forms and receipts. 
+Please complete the forms for your specific reimbursement on the computer: Name, work address, work number, please input Employee or Student ID, specify the Trip/Business purpose be as descriptive as possible. eg. See Travel Template:  [Domestic Travel Continental Reimbursement Form](https://docs.google.com/spreadsheets/d/1kMvmSU6_xnchCeHsZMPWVKGAYTeeHbzSZrmu-PVs5W4/edit#gid=1334716575). Total $ requested should populate once all values have been inserted. Sign and date the form.  
 
 #### Rules
-* Don't buy items with gift cards or reward points (e.g. Amazon Rewards)
+* Don't buy items with gift cards or reward points (e.g. Amazon Rewards). You will not get reimbursed for purchases made with a gift card!
 * Don't buy travel where src_airport != rtn_airport
 * Don't use the word "weekly" for entertainment events.

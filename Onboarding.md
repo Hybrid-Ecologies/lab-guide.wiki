@@ -26,17 +26,6 @@
 10. Join us for lab meeting* (SDH 143)! There will be food. 
 11. Setup the 143 printer on your computer. 
 
-
-## Lab meeting schedule (Spring '18: Wednesday, 1-2pm) 
-* Mar 14 - Only Grads
-* Mar 21 - Only Grads
-* Mar 28 - Cancelled (Spring break)
-* Apr 4 - Only Grads
-* Apr 11 - Only Grads
-* Apr 18 - Open Lab (all invited)
-* Apr 25 - Cancelled (CHI)
-* May 2 - Open Lab (all invited).
-
 ## Hearst Memorial Access (BiD)
 You must to complete these in order:
 

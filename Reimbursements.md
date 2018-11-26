@@ -24,9 +24,8 @@ For Entertainment Forms (Food) select Entertainment Reimbursement Form under [th
 
 0. If you paid for the lunch, this is a "reimbursement request" not a vendor request (so leave Vendor Payment Request contact information empty). Add your name and student ID to the top of the form. Be sure to edit the "descriptive business purpose". Don't use words like "weekly". Unclick "open invitation" (it is a select group invited to the events). 
 1. For each event/meeting, update the number of participants, date of event, total cost, and attendees.
-2. Eric Paulos is the official host. He needs to sign the front, and on the back of the ENT same form have Eric write out what fund to use: swarm, adobe, etc. (This will help to keep a paper trail for Audit purposes).
-3. On the form itself and the ERSO intranet web portal please refrain from using the word weekly.  
-4. Upload the form to ERSO Intranet so $ADMIN can submit these for processing. [Click this link,](https://www.erso.berkeley.edu/ersoapp/people/10816/entertaintment_requests/new?tab=submit_request) then select Eric Paulos as the PI, fill in your information, attach the ENT form + your receipts and submit for approval.
+2. Eric Paulos is the official host. He needs to sign the front.
+3. Upload the form to ERSO Intranet so $ADMIN can submit these for processing. [Click this link,](https://www.erso.berkeley.edu/ersoapp/people/10816/entertaintment_requests/new?tab=submit_request) then select Eric Paulos as the PI, fill in your information, attach the ENT form + your receipts and submit for approval.
 
 To see an example, look at the Entertainment Template: [Entertainment Form Template + Receipts](https://drive.google.com/file/d/0B0E6eI7L0rH9ZkU3aGxVX0gtRDQ/view) 
 Note: If you don't have access to the BOX link above, you'll need to request access to the BOX drive from Eric Paulos.

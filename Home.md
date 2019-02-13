@@ -17,6 +17,7 @@ Are you a new student that needs to onboard? Check out [our handy on-boarding gu
 * [Github Intro](https://github.com/Paulosophy/lab-guide/wiki/How-to-GitHub)
 * [Onboarding](https://github.com/Hybrid-Ecologies/lab-guide/wiki/Onboarding)
 * [Printer setup](https://github.com/Hybrid-Ecologies/lab-guide/wiki/143-printer-setup)
+* [Recruit research assistants](https://github.com/Hybrid-Ecologies/lab-guide/wiki/Advertising-research-opportunities)
 
 #### DIY How-To Guide Grads
 * [IRB](https://github.com/Paulosophy/lab-guide/wiki/IRB)

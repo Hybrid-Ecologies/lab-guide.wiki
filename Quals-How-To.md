@@ -2,6 +2,9 @@
       - online and in paper
       - use Format B (format A requires thesis defense and you don't want that; B is dissertation proposal)
 2. Whitecard
+     - turn it in
+     - you must complete prelim coursework
+     - but not necessarily all coursework
 3. Bring printed PDF of your slide deck so they can take notes. 
 
 They will have your "folder", with all your transcripts etc. 

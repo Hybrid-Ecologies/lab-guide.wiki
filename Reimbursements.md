@@ -20,15 +20,7 @@ On ERSO, the line item description for user study reimbursements should be in th
 See an example of a correctly filled out form [here](https://www.dropbox.com/s/7hx6qtqbwiz5dod/Screenshot%202018-10-17%2010.20.03.png?dl=0).
 
 ### Entertainment (Lunch, Food, etc.)
-[ENT form](http://www.erso.berkeley.edu/erso/sites/default/files/uploads/entertainmentform.v4.pdf). You can also find the Entertainment Reimbursement Form under [the Forms Tab here](http://www.erso.berkeley.edu/erso/content/entertainment-resources#Forms). 
-
-0. If you paid for the lunch, this is a "reimbursement request" not a vendor request (so leave Vendor Payment Request contact information empty). Add your name and student ID to the top of the form. Be sure to edit the "descriptive business purpose". Don't use words like "weekly". Unclick "open invitation" (it is a select group invited to the events). The event code is "Business Meeting (technical)" for most lab lunches.
-1. For each event/meeting, update the number of participants, date of event, total cost, and attendees.
-2. Eric Paulos is the official host.
-3. Upload the form to ERSO Intranet so $ADMIN can submit these for processing. [Click this link,](https://www.erso.berkeley.edu/ersoapp/people/10816/entertaintment_requests/new?tab=submit_request) then select Eric Paulos as the PI, fill in your information, attach the ENT form + your receipts and submit for approval.
-
-To see an example, look at the Entertainment Template: [Entertainment Form Template + Receipts](https://drive.google.com/file/d/0B0E6eI7L0rH9ZkU3aGxVX0gtRDQ/view) 
-Note: If you don't have access to the BOX link above, you'll need to request access to the BOX drive from Eric Paulos.
+There's a new system as of 04/17! This will be updated as we run into problems or develop tips: https://reimburse.berkeley.edu/
 
 ### Travel
 For Travel forms (rental car, travel, car miles, Uber, Hotel stay, incidentals) visit [ERSO's travel resources](http://www.erso.berkeley.edu/erso/content/travel-resources#Forms) and select the form applicable to your travel expenses (Continental Vs. Non-Continental). 

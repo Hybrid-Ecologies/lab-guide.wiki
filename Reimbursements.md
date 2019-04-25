@@ -22,6 +22,8 @@ See an example of a correctly filled out form [here](https://www.dropbox.com/s/7
 ### Entertainment (Lunch, Food, etc.)
 There's a new system as of 04/17! This will be updated as we run into problems or develop tips: https://reimburse.berkeley.edu/
 
+- For **preferred approver** please select Miriam Kader.
+
 ### Travel
 For Travel forms (rental car, travel, car miles, Uber, Hotel stay, incidentals) visit [ERSO's travel resources](http://www.erso.berkeley.edu/erso/content/travel-resources#Forms) and select the form applicable to your travel expenses (Continental Vs. Non-Continental). 
 

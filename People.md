@@ -4,6 +4,7 @@
 * Rundong Tian <rutian@berkeley.edu> 
 * Sarah Sterman <ssterman@berkeley.edu>
 * Molly Nicholas <molecule@berkeley.edu> [Homepage](https://molecule.github.io/)
+* Katherine Song <kwsong@berkeley.edu>
 
 ### Visiting PhD Student
 * Sarah Fox 

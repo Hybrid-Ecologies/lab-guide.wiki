@@ -1,5 +1,4 @@
 ### PhD Students
-* Cesar Torres <cearto@berkeley.edu> [Homepage](http://www.cearto.com)
 * Christie Dierk <cdierk@berkeley.edu> [Homepage](http://www.christinedierk.com)
 * Rundong Tian <rutian@berkeley.edu> 
 * Sarah Sterman <ssterman@berkeley.edu>
@@ -7,7 +6,6 @@
 * Katherine Song <kwsong@berkeley.edu>
 
 ### Visiting PhD Student
-* Sarah Fox 
 
 
 ### Undergrads (Supervised by)
@@ -29,7 +27,11 @@
 * Tim Campbell <timcam@berkeley.edu> [Homepage](http://www.timbcampbell.com)
 * Joanne Lo <jlo@berkeley.edu> [Homepage] (http://www.joannelo.com) 
 * James Pierce <pierjam@gmail.com>
+* Cesar Torres <cearto@berkeley.edu> [Homepage](http://www.cearto.com)
+
+### Alumni (Visiting Scholars)
 * Laura Devendorf <ldevendorf@ischool.berkeley.edu> [Homepage](http://www.artfordorks.com)
+* Sarah Fox 
 
 ### Alumni (Undergrads)
 * Michael Yang <m.yang@berkeley.edu> --- (Molly)

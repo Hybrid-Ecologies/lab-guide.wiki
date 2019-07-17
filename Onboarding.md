@@ -30,8 +30,8 @@
 You must to complete these in order:
 
 1. Find Jennifer Taverbaugh. 298 Hearst Memorial Mining Building (offices to the right of the foyer entrance).
-2. Acquire a building access form.
-3. Obtain BiD Safety Training and Orientation from an active grad BiD member ... currently only Cesar.
+2. Acquire a building access form (also available in a folder above the poster plotter in BiD).
+3. Obtain BiD Safety Training and Orientation from any active grad BiD member and complete [this form](https://docs.google.com/document/d/1_Ax-hgn4OcxZhy_8T0mslZMYrHdxvClSFQScFjV18EU/edit).
 4. Check out BiD internal... http://bid.berkeley.edu/internal/index.php/Moving_into_BID_HOWTO
 5. Find Bjoern (Jacobs 2nd Floor) and have him sign the building access form. 
 6. Turn back into Jennifer.

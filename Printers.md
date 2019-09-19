@@ -1,19 +1,15 @@
-#### Brother HL-3170CDW (BCNM Printer, 4th floor SDH)
-1. Download Driver: [HL-3170CDW Drivers](http://support.brother.com/g/b/downloadtop.aspx?c=us&lang=en&prod=hl3170cdw_all)
-2. Install Printer 
+#### Xerox printer (143 SDH)
+1. Install Printer
 
-    MacOS: Printers & Scanners > + (add new printer)
+    MacOS: System Preferences > Printers & Scanners > + (add new printer)
 
-    IP: 128.32.156.200
+    IP: 169.229.222.225
 
-    Protocol: IPP
+    Protocol: Line Printer Daemon (LPD)
 
-    Use: `Select Software...` or `Other...` and navigate to the driver you downloaded (HL-3170CDW series CUPS). IF you choose `Generic Postscript Printer`, the printer will give the "Access Denied" error.
+    Use: `Generic Postscript Printer`.
 
-3. Email Cesar (<cearto@berkeley.edu>) with your computer login to gain access. To get your computer login:
-
-    Type in `whoami` in Terminal
-4. Paper? It's in Fort Paulos on the bottom bookshelf!
+3. Paper? It's in Fort Paulos on the bottom bookshelf!
 
 Admin use:
 [DNS](http://paulos2dprinter.banatao.berkeley.edu/)

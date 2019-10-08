@@ -11,6 +11,7 @@
 ### Undergrads (Supervised by)
 | Name | Email | Safety Trained?| [HEL Profile?](http://www.hybrid-ecologies.org/people) | Supervised by |
 |:---|:---:|---:|---:|---:|
+| Resham Khanna | reshamkhanna@berkeley.edu | ✗ | ✗ | Molly+Sarah |
 | Advaita Patel | advaita@berkeley.edu | ✓ | ✗ | Cesar |
 | Arianna Ninh | ariannaninh@berkeley.edu | ✓ | ✗ | Molly |
 | Shayna Kothari | shayna.kothari@berkeley.edy | ✓ | ✗ | Sarah |

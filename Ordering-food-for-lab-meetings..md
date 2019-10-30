@@ -1,1 +1,0 @@
-Removed 26 Nov 2018. See the [general instructions for "ENTERTAINMENT"](https://github.com/Hybrid-Ecologies/lab-guide/wiki/Reimbursements) instead.
